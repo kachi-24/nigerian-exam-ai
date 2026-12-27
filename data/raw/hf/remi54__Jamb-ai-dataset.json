@@ -1,0 +1,4266 @@
+[
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Root hairs are developed from the …",
+    "options": {
+      "A": "A. root apex",
+      "B": "B. epidermis of roots",
+      "C": "C. vascular bundles",
+      "D": "D. endodermis",
+      "E": "E. pericycle"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following features can be used to identify Fig 1?",
+    "options": {
+      "A": "A. Position of 7",
+      "B": "B. Its circular nature",
+      "C": "C. Number of 5",
+      "D": "D. Presence of 3",
+      "E": "E. Width of 2"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The main function of 6 is to",
+    "options": {
+      "A": "A. separate 5 from 7",
+      "B": "B. produce more of 5 and 7",
+      "C": "C. produce cork",
+      "D": "D. translocate water and mineral salt",
+      "E": "E. conduct carbon dioxide to the other parts"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The main function of 4 is to",
+    "options": {
+      "A": "A. surround the inner tissues",
+      "B": "B. produce cork",
+      "C": "C. produce root hairs",
+      "D": "D. produce lateral roots",
+      "E": "E. produce more of 3"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "In a dicot leaf, guard cells differ from other epidermal cells because they",
+    "options": {
+      "A": "A. have no definite shape",
+      "B": "B. lack nuclei",
+      "C": "C. are smaller",
+      "D": "D. contain chloroplasts",
+      "E": "E. lack vacuole"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following structures is NOT found in the female agama lizard?",
+    "options": {
+      "A": "A. Pre-anal pads",
+      "B": "B. Eardrum",
+      "C": "C. Gular fold",
+      "D": "D. Nasal scale",
+      "E": "E. Nuchal crest"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Herbs differ from shrubs because they",
+    "options": {
+      "A": "A. do not produce fruits",
+      "B": "B. are useful to herbalists",
+      "C": "C. do not become woody",
+      "D": "D. are only annuals",
+      "E": "E. are only perennials"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "If an isolated living cell is left in distilled water for two hours, it is likely to",
+    "options": {
+      "A": "A. lose some of its water to the surrounding water",
+      "B": "B. lose all of its water to the surrounding water",
+      "C": "C. reproduce by binary fission",
+      "D": "D. become more turgid",
+      "E": "E. die due to excess water"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "If an organic compound has its Hydrogen: Oxygen ratio as 2:1, it is likely to be",
+    "options": {
+      "A": "A. a protein",
+      "B": "B. a carbohydrate",
+      "C": "C. a fat",
+      "D": "D. a fatty acid and glycerol",
+      "E": "E. an amino acid"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following elements are necessary for the formation of chlorophyll in a plant?",
+    "options": {
+      "A": "A. Magnesium and iron",
+      "B": "B. Calcium and potassium",
+      "C": "C. Calcium and sulphur",
+      "D": "D. Potassium and sulphur",
+      "E": "E. Phosphorus and potassium"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following statements is NOT true of mammalian erythrocytes?",
+    "options": {
+      "A": "A. They have haemoglobin",
+      "B": "B. They appear yellow when looked at singly",
+      "C": "C. They are disc-shaped",
+      "D": "D. The cells are more numerous than leucocytes",
+      "E": "E. They have nuclei at maturity"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "In woody plants, gases and water vapour are transported across the stems by the",
+    "options": {
+      "A": "A. xylem fibres",
+      "B": "B. medullary fibres",
+      "C": "C. medullary rays",
+      "D": "D. phloem fibres",
+      "E": "E. phloem parenchyma"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following substances is NOT found in urine?",
+    "options": {
+      "A": "A. Water",
+      "B": "B. Sodium chloride",
+      "C": "C. Nitrogenous compounds",
+      "D": "D. Calcium chloride",
+      "E": "E. Nitrogenous salts"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The kidneys of all vertebrates act as osmo regulators. This means that they",
+    "options": {
+      "A": "A. keep the composition of the plasma constant",
+      "B": "B. regulate osmotic processes",
+      "C": "C. Control the volume of blood entering the kidneys",
+      "D": "D. decrease the osmotic pressure of blood",
+      "E": "E. increase the osmotic pressure of blood"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The movement of part of a plant in response to external stimulus of no particular direction is",
+    "options": {
+      "A": "A. taxism",
+      "B": "B. tropism",
+      "C": "C. haptotropic movement",
+      "D": "D. nastic movement",
+      "E": "E. phototropism"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The part of the mammalian brain responsible for maintaining balance is the",
+    "options": {
+      "A": "A. medulla oblongata",
+      "B": "B. olfactory lobe",
+      "C": "C. cerebellum",
+      "D": "D. cerebrum",
+      "E": "E. frontal lobe"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the labelled parts in Fig 2 will develop into a new bulb?",
+    "options": {
+      "A": "A. 1",
+      "B": "B. 4",
+      "C": "C. 2",
+      "D": "D. 3",
+      "E": "E. 5"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "In the onion bulb, food is stored in the",
+    "options": {
+      "A": "A. stem",
+      "B": "B. lateral buds",
+      "C": "C. cotyledons",
+      "D": "D. outer scale leaves",
+      "E": "E. leaf bases"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Groundnut is not really a ‘nut’ in the biological sense because",
+    "options": {
+      "A": "A. it is harvested from inside the ground",
+      "B": "B. its pericarp is not hard and tough",
+      "C": "C. the fruit is succulent",
+      "D": "D. it is an achene"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "What type of fruit is formed from a single flower having several free carpels?",
+    "options": {
+      "A": "A. multiple fruit",
+      "B": "B. Simple fruit",
+      "C": "C. Aggregate fruit",
+      "D": "D. Dehiscent fruit",
+      "E": "E. Indehiscent fruit"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "A 28g soil sample was heated to a constant weight of 24g. When further heated to red hot and cooled, it weighed 18g. What is the percentage of humus in the soil?",
+    "options": {
+      "A": "A. 22.2",
+      "B": "B. 55.6",
+      "C": "C. 75.0",
+      "D": "D. 25.9",
+      "E": "E. 35.7"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following diseases is NOT caused by a virus?",
+    "options": {
+      "A": "A. Rinderpest",
+      "B": "B. Maize rust",
+      "C": "C. Newcastle disease",
+      "D": "D. Swine fever",
+      "E": "E. Cassava mosaic disease"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "A centipede differs from a millipede by its",
+    "options": {
+      "A": "A. colour",
+      "B": "B. numerous abdominal segments",
+      "C": "C. paired legs on each abdominal segment",
+      "D": "D. poison claws",
+      "E": "E. cylindrical body"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "An organism having one pair of identical genes is",
+    "options": {
+      "A": "A. heterozygous",
+      "B": "B. homologous",
+      "C": "C. dominant",
+      "D": "D. recessive",
+      "E": "E. homozygous"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "DNA is different from RNA because it contains",
+    "options": {
+      "A": "A. thymine",
+      "B": "B. adenine",
+      "C": "C. uracil",
+      "D": "D. cytosine",
+      "E": "E. ribose"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following substances is NOT an excretory product?",
+    "options": {
+      "A": "A. Faeces",
+      "B": "B. Carbon dioxide",
+      "C": "C. Water",
+      "D": "D. Urea",
+      "E": "E. Salt"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The order of evolution of the following animal groups is",
+    "options": {
+      "A": "A. Pisces > Reptiles > Amphibians > Mammals",
+      "B": "B. Amphibians > Pisces > Reptiles > Mammals",
+      "C": "C. Mammals > Reptiles > Amphibians > Pisces",
+      "D": "D. Pisces > Amphibians > Reptiles > Mammals",
+      "E": "E. Reptiles > Pisces > Amphibians > Mammals"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following statements is correct about the cornea and lens of the mammalian eye?",
+    "options": {
+      "A": "A. The lens refracts light more than the cornea",
+      "B": "B. Both the cornea and the lens are adjustable",
+      "C": "C. The cornea refracts light more than the lens",
+      "D": "D. Both are uniformly curved",
+      "E": "E. Only the lens can refract light rays"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Plants which can survive in places where the water supply is limited are",
+    "options": {
+      "A": "A. bryophytes",
+      "B": "B. mesophytes",
+      "C": "C. xerophytes",
+      "D": "D. hydrophytes",
+      "E": "E. pteridophytes"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Banana, plantain and pineapple can be grouped together because they",
+    "options": {
+      "A": "A. produce small seeds",
+      "B": "B. are multiple fruits",
+      "C": "C. produce suckers",
+      "D": "D. have runners",
+      "E": "E. have bulbils"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "One disease NOT caused directly by bacteria is",
+    "options": {
+      "A": "A. malaria",
+      "B": "B. tuberculosis",
+      "C": "C. pneumonia",
+      "D": "D. tetanus",
+      "E": "E. cholera"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "In what order do the following structures develop during the metamorphosis of the toad? 1. External gills 2. Internal gills 3. Forelimbs 4. Hindlimbs 5. Mouth.",
+    "options": {
+      "A": "A. 1 2 3 4 5",
+      "B": "B. 1 5 2 4 3",
+      "C": "C. 1 3 4 5",
+      "D": "D. 5 3 4 1 2",
+      "E": "E. 5 4 3 2 1"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The dental formula i 3/3: c 1/1: pm 4/4: m 2/3 = 42 represents that of a",
+    "options": {
+      "A": "A. rabbit",
+      "B": "B. full grown man",
+      "C": "C. young child",
+      "D": "D. dog",
+      "E": "E. sheep"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following statements is NOT true of insectivorous plants?",
+    "options": {
+      "A": "A. They obtain part of their food by trapping and feeding on insects",
+      "B": "B. They attract insects simply because of pollination",
+      "C": "C. They can grow in soils poor in nitrogenous salts",
+      "D": "D. They can supplement the nitrogen supply by feeding on insects",
+      "E": "E. Examples include butterworts, sundews and pitcher plants"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of these worms is beneficial to man?",
+    "options": {
+      "A": "A. Hookworm",
+      "B": "B. Tapeworm",
+      "C": "C. Roundworm",
+      "D": "D. Earthworm",
+      "E": "E. Guinea worm"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Starting from the skull end, the vertebrae are arranged in the following order:",
+    "options": {
+      "A": "A. axis, atlas, cervical, thoracic, and lumbar",
+      "B": "B. atlas, cervical, axis, thoracic, and lumbar",
+      "C": "C. atlas, axis, thoracic, cervical, and lumbar",
+      "D": "D. atlas, axis, cervical, thoracic, and lumbar",
+      "E": "E. atlas, thoracic, cervical axis, and lumbar"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following diseases could be exclusively associated with a river basin?",
+    "options": {
+      "A": "A. Malaria",
+      "B": "B. Syphilis",
+      "C": "C. Onchocerciasis",
+      "D": "D. Cholera",
+      "E": "E. Poliomyelitis"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following represents the evolutionary sequence in these plants? 1. Flowering plants, 2. Ferns, 3. Mosses, 4. Algae, 5. Conifers.",
+    "options": {
+      "A": "A. 2 1 4 3 5",
+      "B": "B. 5 4 3 2 1",
+      "C": "C. 2 4 5 1 3",
+      "D": "D. 3 2 4 5 1",
+      "E": "E. 4 3 2 5 1"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following will NOT allow osmosis to take place?",
+    "options": {
+      "A": "pig’s bladder",
+      "B": "Cellophane",
+      "C": "Parchment paper",
+      "D": "Transparent polythene",
+      "E": "Cow's bladder"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following statements on the mammalian circulatory system is NOT true?",
+    "options": {
+      "A": "Blood in the pulmonary artery is richer in oxygen content than blood in the pulmonary vein",
+      "B": "The blood in the hepatic portal vein is the richest in food substances",
+      "C": "Blood flow is controlled by valves in the veins",
+      "D": "Arteries are generally thicker and larger than veins",
+      "E": "Fibrin helps in the formation of blood clot"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "In a positive phototropic response of a coleoptile, the region of greatest curvature is brought about by the",
+    "options": {
+      "A": "movement of auxins away from the region of curvature",
+      "B": "even distribution of auxins in all parts of the coleoptile",
+      "C": "inhibition of growth by auxins in the region of smaller curvature",
+      "D": "concentration of auxins in the region of curvature",
+      "E": "absence of auxins in the coleoptile"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The tuber of cassava is NOT a stem tuber because it",
+    "options": {
+      "A": "is distended with food reserve",
+      "B": "has an aerial shoot portion",
+      "C": "has other structures that could be called roots",
+      "D": "lacks axillary buds",
+      "E": "has a bark over its stored food"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The function of the ossicles (malleus, incus, and stapes) in the mammalian ear is the",
+    "options": {
+      "A": "transmission of vibrations",
+      "B": "regulation of pressures",
+      "C": "support of the inner ear",
+      "D": "maintenance of balance during motion",
+      "E": "secretion of oil"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following instruments is used for determining turbidity of water?",
+    "options": {
+      "A": "Thermometer",
+      "B": "Secchi Disc",
+      "C": "Rain gauge",
+      "D": "Hygrometer",
+      "E": "Wind vane"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following is NOT a characteristic of monocot plants?",
+    "options": {
+      "A": "occurrence of secondary thickening",
+      "B": "Parallel venation",
+      "C": "Scattered vascular bundles",
+      "D": "Floral parts arranged in threes",
+      "E": "Periath is usually insignificant"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which sequence represents the correct order of organisms in a food chain? 1. Toad, 2. Mucuna, 3. Grasshopper, 4. Snake, 5. Hawk.",
+    "options": {
+      "A": "5, 4, 1, 3, 2",
+      "B": "1, 2, 3, 4, 5",
+      "C": "2, 1, 3, 4, 5",
+      "D": "2, 3, 1, 5, 4",
+      "E": "2, 3, 1, 4, 5"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "In Rhizopus, carbohydrate is stored in the form of",
+    "options": {
+      "A": "glucose",
+      "B": "paramylon",
+      "C": "glycogen",
+      "D": "starch",
+      "E": "oil"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following statements about the rate of transpiration is INCORRECT? It is",
+    "options": {
+      "A": "dependent on temperature",
+      "B": "affected by changes in light intensity",
+      "C": "unaffected by humidity",
+      "D": "dependent on air movement",
+      "E": "affected by availability of water"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "‘Jointed skeleton’ is absent in the",
+    "options": {
+      "A": "cockroach",
+      "B": "spider",
+      "C": "millipede",
+      "D": "snail",
+      "E": "dragonfly"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following statements about the definition of man is Incorrect? Man has",
+    "options": {
+      "A": "more molars than incisors",
+      "B": "no diastema",
+      "C": "the same number of teeth on upper and lower jaws",
+      "D": "a total of thirty-two teeth",
+      "E": "a total of six molars"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "When a Spirogyra cell is immersed in a salt solution more concentrated than its cell sap, it",
+    "options": {
+      "A": "remains unchanged",
+      "B": "takes up water and burst",
+      "C": "absorbs a little water",
+      "D": "loses water and shrivel",
+      "E": "becomes turgid"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Urea is produced in the",
+    "options": {
+      "A": "liver",
+      "B": "bladder",
+      "C": "spleen",
+      "D": "kidneys",
+      "E": "gall bladder"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "What is the genetic ratio of the F2 generation if members of F generation are allowed to self-pollinate?",
+    "options": {
+      "A": "1 tall: 3 short",
+      "B": "3 tall:1 short",
+      "C": "1 tall: 1 short",
+      "D": "4 shorts: 0 tall",
+      "E": "4 tall:0 short"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The path taken by glucose from the ileum to the heart is",
+    "options": {
+      "A": "ileum, hepatic portal vein, hepatic artery, vena cava, heart",
+      "B": "ileum, hepatic portal, artery, hepatic artery, venacave, heart",
+      "C": "ileum, hepatic portal vein, vena cava, heart",
+      "D": "ileum, hepatic vein, vena cava, heart",
+      "E": "ileum, hepatic portal vein, hepatic vein, vena cava, heart"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "X is a crystalline salt of sodium. Solution of X in water turns litmus red and produces a gas that turns lime water milky when added to sodium carbonate. With barium chloride solution, X gives a white precipitate which is insoluble in dilute hydrochloric acid. X is",
+    "options": {
+      "A": "Na2CO3",
+      "B": "NaHCO3",
+      "C": "NaHSO4",
+      "D": "Na2SO3",
+      "E": "Na2SO4"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The alkanol obtained from the production of soap is",
+    "options": {
+      "A": "ethanol",
+      "B": "glycerol",
+      "C": "methanol",
+      "D": "propanol",
+      "E": "glycol"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The flame used by welders in cutting metals is",
+    "options": {
+      "A": "butane gas flame",
+      "B": "acetylene flame",
+      "C": "kerosene flame",
+      "D": "oxy-acetylene flame",
+      "E": "oxygen flame"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Consecutive members of an alkane homologous series differ by",
+    "options": {
+      "A": "CH",
+      "B": "CH2",
+      "C": "CH3",
+      "D": "CnHn",
+      "E": "CnH2n+2"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "If an element has the electronic configuration 1s2 2s2 2p6 3s2 3p2, it is",
+    "options": {
+      "A": "a metal",
+      "B": "an alkaline earth metal",
+      "C": "an s-block element",
+      "D": "a p-block element",
+      "E": "a transition element"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Some copper (II) sulfate pentahydrate (CuSO4·5H2O) was heated at 120°C with the following results: Wt of crucible = 10.00 g; Wt of crucible + CuSO4·5H2O = 14.98 g; Wt of crucible + residue = 13.54 g. How many molecules of water of crystallization were lost?",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "5"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The three-dimensional shape of methane is",
+    "options": {
+      "A": "hexagonal",
+      "B": "trigonal",
+      "C": "linear",
+      "D": "tetrahedral",
+      "E": "cubical"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Compound W is",
+    "options": {
+      "A": "a soap",
+      "B": "an oil",
+      "C": "an alkane",
+      "D": "an ester",
+      "E": "sucrose"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The molecular formula of X is",
+    "options": {
+      "A": "C12H22O11",
+      "B": "C6H12O6",
+      "C": "C3H6O3",
+      "D": "C7H14O7",
+      "E": "C4H3O4"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The reaction of X with yeast forms the basis of the",
+    "options": {
+      "A": "plastic industry",
+      "B": "textile industry",
+      "C": "brewing industry",
+      "D": "soap industry",
+      "E": "dyeing industry"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "A mixture of common salt, ammonium chloride, and barium sulphate can best be separated by",
+    "options": {
+      "A": "addition of water followed by filtration then sublimation",
+      "B": "addition of water followed by sublimation then filtration",
+      "C": "sublimation followed by addition of water then filtration",
+      "D": "fractional distillation",
+      "E": "fractional crystallization"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following relationships between the pressure P, the volume V, and the temperature T, represents ideal gas behavior?",
+    "options": {
+      "A": "P & VT",
+      "B": "P & T/V",
+      "C": "PT & V",
+      "D": "PV & VT",
+      "E": "P & V/T"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "In the above experiment (fig1) the litmus paper will initially",
+    "options": {
+      "A": "be bleached",
+      "B": "turn green",
+      "C": "turn red",
+      "D": "turn blue",
+      "E": "turn black"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The color imparted to a flame by calcium ion is",
+    "options": {
+      "A": "green",
+      "B": "blue",
+      "C": "brick-red",
+      "D": "yellow",
+      "E": "lilac"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "In the reaction M + N → P; ΔH = + Q kJ. Which of the following would increase the concentration of the product?",
+    "options": {
+      "A": "Decreasing the concentration of N",
+      "B": "Increasing the concentration of P",
+      "C": "Adding a suitable catalyst",
+      "D": "Decreasing the temperature"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "In which of the following processes is iron being oxidized? \n1. Fe + H2SO4 → H2 + FeSO4 \n2. FeSO4 + H2S → FeS + H2SO4 \n3. FeCl2 + Cl2 → 2FeCl3 \n4. FeCl3 + SnCl2 → 2FeCl2 + SnCl4",
+    "options": {
+      "A": "1 only",
+      "B": "2 only",
+      "C": "3 only",
+      "D": "1 and 3",
+      "E": "2 and 4"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "In the above experiment (fig.2), a current was passed for 10 minutes and 0.63 g of copper was found to be deposited on the cathode of a CuSO4 cell. The weight of Ag deposited in an AgNO3 cell during the same period would be [Cu = 63, Ag = 108]",
+    "options": {
+      "A": "0.54 g",
+      "B": "1.08 g",
+      "C": "1.62 g",
+      "D": "2.16 g",
+      "E": "3.24 g"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "In the reaction Fe + Cu2+ → Fe2+ + Cu, iron displaces copper ions to form copper. This is due to the fact that",
+    "options": {
+      "A": "iron is in the metallic form while copper is in the ionic form",
+      "B": "the atomic weight of copper is greater than that of iron",
+      "C": "copper metal has more electrons than iron metal",
+      "D": "iron is an inert metal",
+      "E": "iron is higher in the electrochemical series than copper"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The correct name of the compound with the structural formula C2H5C=CH2 with a CH3 branch is",
+    "options": {
+      "A": "2-methylbut-1-ene",
+      "B": "2-methylbut-2-ene",
+      "C": "2-methylbut-1-ene",
+      "D": "2-ethylprop-1-ene",
+      "E": "2-ethylprop-2-ene"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "How many isomeric forms are there for the molecular formula C3H6Br2?",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "5"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "A piece of burning sulphur will continue to burn in a gas jar of oxygen to give misty fumes which readily dissolve in water. The resulting liquid is",
+    "options": {
+      "A": "sulphur (IV) trioxide",
+      "B": "tetraoxosulphate (VI) acid",
+      "C": "trioxosulphate (IV) acid",
+      "D": "dioxosulphate (II) acid",
+      "E": "hydrogen sulphide"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Sodium decahydrate (Na2SO4·10H2O) on exposure to air loses all its water of crystallization. The process of loss is known as",
+    "options": {
+      "A": "Efflorescence",
+      "B": "Hygroscopy",
+      "C": "Deliquescence",
+      "D": "Effervescence",
+      "E": "Dehydration"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following happens during the electrolysis of molten sodium chloride?",
+    "options": {
+      "A": "Sodium ion loses an electron",
+      "B": "Chlorine atom gains an electron",
+      "C": "Chloride ion gains an electron",
+      "D": "Sodium ion is oxidized",
+      "E": "Chloride ion is oxidized"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Crude petroleum pollutant usually seen on some Nigerian creeks and waterways can be dispersed or removed by",
+    "options": {
+      "A": "heating the affected parts to boil off the petroleum",
+      "B": "mechanically stirring to dissolve the petroleum in water",
+      "C": "pouring organic solvents to dissolve the petroleum",
+      "D": "spraying the water with detergents",
+      "E": "cooling to freeze out the petroleum"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "An element is electronegative if",
+    "options": {
+      "A": "it has a tendency to exist in the gaseous form",
+      "B": "its ions dissolve readily in water",
+      "C": "it has a tendency to lose electrons",
+      "D": "it has a tendency to gain electrons",
+      "E": "it readily forms covalent bonds"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Solution X, Y, and Z have pH values 3.0, 5.0, and 9.0 respectively. Which of the following statements is correct?",
+    "options": {
+      "A": "All the solutions are acidic",
+      "B": "All solutions are basic",
+      "C": "Y and Z are more acidic than water",
+      "D": "Y is more acidic than X",
+      "E": "Z is the least acidic"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "In the reactions: \n(1) H₂(g) + ½ O₂(g) → H₂O(l); ΔH = -2.86 kJ\n(2) C(s) + O₂(g) → CO₂(g); ΔH = -406 kJ\nThe equations imply that",
+    "options": {
+      "A": "more heat is absorbed than evolved in (1)",
+      "B": "more heat is absorbed in (2)",
+      "C": "less heat is evolved in (1)",
+      "D": "reaction (2) proceeds faster than (1)",
+      "E": "reaction (1) proceeds faster than (2)"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of these metals, Mg, Fe, Pb, and Cu, will dissolve in dilute HCl?",
+    "options": {
+      "A": "All the metals",
+      "B": "Mg, Fe, and Cu",
+      "C": "Mg, Fe, and Pb",
+      "D": "Mg and Fe only",
+      "E": "Mg only"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Stainless steel is an alloy of",
+    "options": {
+      "A": "Carbon, iron, and lead",
+      "B": "Carbon, iron, and chromium",
+      "C": "Carbon, iron, and copper",
+      "D": "Carbon, iron, and silver",
+      "E": "Carbon and iron only"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "What volume of 0.50 M H₂SO₄ will exactly neutralize 20 cm³ of 0.1 M NaOH solution?",
+    "options": {
+      "A": "2.0 cm³",
+      "B": "5.0 cm³",
+      "C": "6.8 cm³",
+      "D": "8.3 cm³",
+      "E": "10.4 cm³"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following pairs of gases will NOT react further with oxygen at a temperature between 30°C and 400°C?",
+    "options": {
+      "A": "SO2 and NH3",
+      "B": "CO2 and H2",
+      "C": "NO2 and SO3",
+      "D": "CO and H2",
+      "E": "SO3 and NO"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Some metals are extracted from their ores after some preliminary treatments by electrolysis (L), some by thermal reaction (T), and some by a combination of both processes (TL). Which setup for the extraction of iron, copper, and aluminum is correct?",
+    "options": {
+      "A": "Iron (L), copper (L), aluminum (T)",
+      "B": "Iron (T), copper (L), aluminum (T)",
+      "C": "Iron (TL), copper (TL), aluminum (TL)",
+      "D": "Iron (L), copper (T), aluminum (T)",
+      "E": "Iron (T), copper (L), aluminum (TL)"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "In the preparation of pure crystals of Cu(NO3)2 starting with CuO, a student followed these steps. Which of these shows a flaw?",
+    "options": {
+      "A": "Some CuO was reacted with excess dilute H2SO4",
+      "B": "The solution was concentrated",
+      "C": "When the concentrate was cooled, crystals formed were removed by filtration",
+      "D": "The crystals were washed with very cold water",
+      "E": "The crystals were then allowed to dry"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following separation processes is most likely to yield high-quality ethanol (>95%) from palm wine?",
+    "options": {
+      "A": "Fractional distillation without a dehydrant",
+      "B": "Simple distillation without a dehydrant",
+      "C": "Fractional distillation with a dehydrant",
+      "D": "Column chromatography",
+      "E": "Evaporation"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Increasing the pressure of a gas",
+    "options": {
+      "A": "lowers the average kinetic energy of the molecules",
+      "B": "decreases the density of the gas",
+      "C": "decreases the temperature of the gas",
+      "D": "increases the density of the gas",
+      "E": "increases the volume of the gas"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "2.5 g of a hydrated barium salt gave on heating, 2.13 g of the anhydrous salt. Given that the relative molecular mass of the anhydrous salt is 208, the number of molecules of water of crystallization of the barium salt is",
+    "options": {
+      "A": "10",
+      "B": "7",
+      "C": "5",
+      "D": "2",
+      "E": "1"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "3.06 g of a sample of potassium trioxochlorate (V) (KClO3) was required to make a saturated solution with 10 cm³ of water at 25°C. The solubility of the salt at 25°C is [K = 39, Cl = 35.5, O = 16]",
+    "options": {
+      "A": "5.0 moles dm³",
+      "B": "3.0 moles dm³",
+      "C": "2.5 moles dm³",
+      "D": "1.0 moles dm³",
+      "E": "0.5 moles dm³"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The cracking process is very important in the petroleum industry because it",
+    "options": {
+      "A": "gives purer products",
+      "B": "yields more lubricants",
+      "C": "yields more engine fuels",
+      "D": "yields more asphalt",
+      "E": "yields more candle wax"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "A gas that can behave as a reducing agent towards chlorine and as an oxidizing agent toward hydrogen sulphide is",
+    "options": {
+      "A": "O2",
+      "B": "NO",
+      "C": "SO2",
+      "D": "NH3",
+      "E": "CO2"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following solutions will give a white precipitate with barium chloride solution and a green flame test?",
+    "options": {
+      "A": "Na2SO4",
+      "B": "CuSO4",
+      "C": "CaSO4",
+      "D": "CaCl2",
+      "E": "(NH4)2SO4"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The mass of an atom is determined by",
+    "options": {
+      "A": "its ionization potential",
+      "B": "its electrochemical potential",
+      "C": "the number of protons",
+      "D": "the number of neutrons and protons",
+      "E": "the number of neutrons and electrons"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following is a neutralization reaction?",
+    "options": {
+      "A": "Addition of chloride solution",
+      "B": "Addition of trioxonitrate (V) acid (nitric acid) to distilled water",
+      "C": "Addition of trioxonitrate (V) acid (nitric acid) to tetraoxosulphate (VI) acid (sulphuric acid)",
+      "D": "Addition of trioxonitrate (V) solution (potassium nitrate)",
+      "E": "Addition of trioxonitrate (V) acid (nitric acid) to potassium hydroxide solution"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "A jet plane carrying 3,000 kg of ethane burns off all the gas forming water and carbon dioxide. If all the carbon dioxide is expelled and the water formed is condensed and kept on board the plane, then the gain in weight is",
+    "options": {
+      "A": "1,800 kg",
+      "B": "900 kg",
+      "C": "600 kg",
+      "D": "2,400 kg",
+      "E": "1,200 kg"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Liquid X reacts with sodium trioxocarbonate (IV) (Na2CO3) to give a gas which turns calcium chloride solution milky. X is",
+    "options": {
+      "A": "Na2SO4 (aq)",
+      "B": "KI (aq)",
+      "C": "An alkali",
+      "D": "An acid",
+      "E": "A hydrocarbon"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following statements is FALSE?",
+    "options": {
+      "A": "Copper (II) ion can be reduced to copper (I) ion by hydrochloric acid and zinc",
+      "B": "Sodium metal dissolves in water giving oxygen",
+      "C": "Nitrogen is insoluble in water",
+      "D": "Carbon dioxide is soluble in water",
+      "E": "Lead has a higher atomic weight than copper"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "When sodium dioxonitrate (III) (NaNO2) dissolves, it is",
+    "options": {
+      "A": "Exothermic",
+      "B": "Endothermic",
+      "C": "Isothermic",
+      "D": "Isomeric",
+      "E": "Hygroscopic"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The equilibrium reaction between copper (I) chloride and chloride at 25°C and 1 atmosphere is represented by the equation:\n2CuCl + Cl₂ ⇌ 2CuCl₂ ΔH = -166 kJ. Which of the following statements is TRUE for the reaction, with pressure remaining constant?",
+    "options": {
+      "A": "More CuCl₂ is formed at 40°C",
+      "B": "More CuCl₂ is formed at 10°C",
+      "C": "Less CuCl₂ is formed at 10°C",
+      "D": "There is no change in CuCl₂ formed at 40°C and 10°C",
+      "E": "More CuCl₂ is consumed at 40°C"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Zn + H₂SO₄ → ZnSO₄ + H₂\nThe rate of the above reaction will be greatly increased if",
+    "options": {
+      "A": "the zinc is in powdered form",
+      "B": "a greater volume of the acid is used",
+      "C": "a smaller volume of the acid is used",
+      "D": "the reaction vessel is immersed in an ice-bath",
+      "E": "the zinc is in the form of pellets"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Zn + H₂SO₄ → ZnSO₄ + H₂\nIn the above reaction, how much zinc will be left undissolved if 2.00 g of zinc is treated with 10 cm³ of 1.0 M H₂SO₄? [Zn = 65, S = 32, O = 16, H = 1]",
+    "options": {
+      "A": "1.35 g",
+      "B": "1.00 g",
+      "C": "0.70 g",
+      "D": "0.65 g",
+      "E": "0.06 g"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "30 cm³ of 0.1 M Al(NO₃)₃ solution is reacted with 100 cm³ of 0.15 M NaOH solution. Which is in excess and by how much?",
+    "options": {
+      "A": "NaOH solution, by 70 cm³",
+      "B": "NaOH solution, by 60 cm³",
+      "C": "NaOH solution by 40 cm³",
+      "D": "Al(NO₃)₃ solution by 20 cm³",
+      "E": "Al(NO₃)₃ solution by 10 cm³"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Commerce is defined as the study of how",
+    "options": {
+      "A": "man utilizes the resources in his physical environment",
+      "B": "man produces, distributes and consumes his goods and services",
+      "C": "man buys, sells and distributes goods and services",
+      "D": "raw materials are changed into finished goods."
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The type of activity which turns processed raw materials into consumer and industrial goods is described as",
+    "options": {
+      "A": "extractive",
+      "B": "manufacturing",
+      "C": "constructive",
+      "D": "processing"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The production process that combines two or more raw materials into one end product is",
+    "options": {
+      "A": "conditioning",
+      "B": "blending",
+      "C": "merging",
+      "D": "synthesis"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "A demonstration of social responsibility by a business is the payment of",
+    "options": {
+      "A": "taxes to government",
+      "B": "dividends to shareholders",
+      "C": "interest on loans",
+      "D": "premium for insurance"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "A distinguishing characteristic of a limited liability company is that it",
+    "options": {
+      "A": "is a collection of many sole proprietors",
+      "B": "is a multiple partnership",
+      "C": "can sue and be sued",
+      "D": "has limited resources"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following takes place when firms producing at different stages in the same industry combine?",
+    "options": {
+      "A": "Conglomeration",
+      "B": "Vertical integration",
+      "C": "Horizontal integration",
+      "D": "Cartel"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following groups is paid first when a firm liquidates?",
+    "options": {
+      "A": "Preference shareholders",
+      "B": "Debenture holders",
+      "C": "Ordinary shareholders",
+      "D": "Cumulative preference shareholders"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Compulsory dissolution of a business can arise from",
+    "options": {
+      "A": "an agreement by the owners",
+      "B": "a declaration by a court of law",
+      "C": "the termination of its life",
+      "D": "an unfavourable economic climate"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "What is the circulating capital of the sole proprietor?",
+    "options": {
+      "A": "N27, 380",
+      "B": "N34, 980",
+      "C": "N36, 180",
+      "D": "N51, 680"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": 1992,
+    "question": "What is the working capital as at December 31, 1992?",
+    "options": {
+      "A": "N65, 250",
+      "B": "N60, 000",
+      "C": "N48, 650",
+      "D": "N41, 950"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": 1991,
+    "question": "A company earned a total revenue of N108 million with a total cost of N91 million in 1991. If it paid 45% tax on its gross profit for that year, determine its net profit.",
+    "options": {
+      "A": "N24.65 million",
+      "B": "N17.00 million",
+      "C": "N9.35 million",
+      "D": "N7.65 million"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "What are fixtures and fittings in a balance sheet?",
+    "options": {
+      "A": "Liquid capital",
+      "B": "Current assets",
+      "C": "Fixed assets",
+      "D": "Working capital"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Government impose import duties for the following reasons EXCEPT",
+    "options": {
+      "A": "to raise revenue for other services",
+      "B": "to act as a retaliatory measure against other governments",
+      "C": "to discourage the redistribution of income at home",
+      "D": "to protect home industries from external competition"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Sole enterprise may flourish best in",
+    "options": {
+      "A": "a mining business",
+      "B": "a retailing business",
+      "C": "an oil exploration business",
+      "D": "a car assembly business"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The use of coin-operated machines to sell goods is a form of",
+    "options": {
+      "A": "personal selling",
+      "B": "retailing",
+      "C": "wholesaling",
+      "D": "mail-order selling"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "What is the major function of the wholesaler?",
+    "options": {
+      "A": "Buying from small-scale producers and selling to exporters",
+      "B": "Buying in bulk and selling in small quantities",
+      "C": "Granting of credit facilities to retailers",
+      "D": "Providing information to manufacturers on market situation"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The rate at which a country’s exports exchange for its imports is called",
+    "options": {
+      "A": "balance of payments",
+      "B": "balance of trade",
+      "C": "terms of payment",
+      "D": "terms of trade"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The difference between the total payments for imports and the receipts from exports within a given period is referred to as",
+    "options": {
+      "A": "balance of payments",
+      "B": "balance of trade",
+      "C": "comparative cost advantage",
+      "D": "comparative advantage"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "A pro forma invoice is NOT required when",
+    "options": {
+      "A": "quoting for the supply of goods",
+      "B": "goods are sent on approval",
+      "C": "dealing regularly with a customer",
+      "D": "final prices are uncertain"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following statements is TRUE about sea transport?",
+    "options": {
+      "A": "All ships have specific routes to ply.",
+      "B": "All ships must be insured at every journey",
+      "C": "All ships are insured separately from the crew",
+      "D": "All ships normally arrive at their destination with goods"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The postal organization which preceded Nigerian Postal Service is",
+    "options": {
+      "A": "Post and Telecommunications",
+      "B": "Post and Telephone",
+      "C": "Post and Teleprinter",
+      "D": "Post and Telegraph"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Goods discharged from ships on which import duties have not been paid are kept in the",
+    "options": {
+      "A": "ordinary warehouse",
+      "B": "public warehouse",
+      "C": "private warehouse",
+      "D": "bonded warehouse"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "A sole proprietor insured his goods worth N200,000 for half the value. There was a fire incident in which goods valued at N80,000 were destroyed. The value of compensation expected from the insurer is",
+    "options": {
+      "A": "N40,000",
+      "B": "N80,000",
+      "C": "N100,000",
+      "D": "N200,000"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "One of the effects of the devaluation of the Naira is that the",
+    "options": {
+      "A": "goods that can be imported with the Naira have become cheaper",
+      "B": "value of other currencies relative to the Naira have become cheaper",
+      "C": "goods that can be exported from Nigeria have become costlier",
+      "D": "imports that can be bought with the Naira have become costlier"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Drawing two parallel lines across a cheque means that it has to be paid into the account of the",
+    "options": {
+      "A": "payee",
+      "B": "drawer",
+      "C": "drawee",
+      "D": "payer"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The financial institution established to boost Nigeria’s trade with the rest of the world is called",
+    "options": {
+      "A": "Nigerian Deposit Insurance Corporation",
+      "B": "Nigeria Economist Reconstruction Fund",
+      "C": "Nigerian Industrial Development Bank",
+      "D": "Nigerian Export-Import Bank"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following is both direct and indirect credit enterprise?",
+    "options": {
+      "A": "Co-operative and thrifts society",
+      "B": "Retail co-operative society",
+      "C": "Consumer co-operative society",
+      "D": "Wholesaler co-operative society"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The business in the stock exchange is characterized essentially by",
+    "options": {
+      "A": "dealing",
+      "B": "brokerage",
+      "C": "speculations",
+      "D": "transactions"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The Second-Tier Securities Market is",
+    "options": {
+      "A": "an appendage to the Nigerian Stock Exchange",
+      "B": "a member of the Nigeria Stock Exchange",
+      "C": "meant for the shares of the quoted private companies",
+      "D": "a regulating arm of the Nigeria Stock Exchange"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The elements of the marketing mix are",
+    "options": {
+      "A": "product, promotion, place and price",
+      "B": "personal selling, advertising and research",
+      "C": "promotion, production, place and price",
+      "D": "procurement, price, product and place"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following items has the shortest effect on the consumer?",
+    "options": {
+      "A": "Fashion",
+      "B": "Innovation",
+      "C": "Fad",
+      "D": "Attribute"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following is a form of sales promotion?",
+    "options": {
+      "A": "Advertising on radio",
+      "B": "Offering free samples",
+      "C": "Distributing printed materials",
+      "D": "Advertising on Television"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "One advantage of personal selling over all other elements of promotion is that",
+    "options": {
+      "A": "it can provide instant feedback",
+      "B": "it is very cheap in terms of cost per contract",
+      "C": "it does not need to use mass media",
+      "D": "sales people are well trained"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following must be present in an agency by agreement?",
+    "options": {
+      "A": "Intentions",
+      "B": "Will",
+      "C": "Consent",
+      "D": "Authority"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "An agreement to sell is distinguishable from a sale because in the former, the transfer of goods is",
+    "options": {
+      "A": "not anticipated",
+      "B": "not discussed",
+      "C": "deferred",
+      "D": "immediate"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Mr. Amusa says to Mr Bello 'I will sell you this hat for N30'. And Mr Bello replied 'I will pay N29'. The contract is",
+    "options": {
+      "A": "an offer and acceptance",
+      "B": "an implied contract",
+      "C": "a complete simple contract",
+      "D": "an offer but no acceptance"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Nationalization of an industry means that its ownership becomes that of",
+    "options": {
+      "A": "government",
+      "B": "shareholders",
+      "C": "taxpayers",
+      "D": "indigenes"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The Comprehensive Import Supervision Scheme was set up by the federal government in order to",
+    "options": {
+      "A": "reverse Nigeria’s unfavorable balance",
+      "B": "promote fair trade between Nigeria and other countries",
+      "C": "counteract all fraudulent business deals of Nigerians with other nationals",
+      "D": "ensure that imports into Nigeria are of the correct quality, value and quantity"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following has powers to order withdrawal of a particular food item from circulation?",
+    "options": {
+      "A": "Standards Organisation of Nigeria",
+      "B": "Federal High Courts in Nigeria",
+      "C": "Food and Drugs Department of the Federal Ministry of Health",
+      "D": "Local government health inspectors"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following maxims negates the principle of collective bargaining?",
+    "options": {
+      "A": "Individual employees have weak bargaining base",
+      "B": "Individual employees attain strength when they come together in a union",
+      "C": "Only members of the union can benefit from agreements negotiated by the union",
+      "D": "Collective bargaining covers the vast majority of employees, whether union members or not"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "NACCIMA stands for",
+    "options": {
+      "A": "Nigerian-American Centre for Culture Industries, Mines and Arts",
+      "B": "Nigerian Association for Culture, Civics, Industries, Minerals and Arts",
+      "C": "National Agency for Culture, Civilization, Investments, Manufacturing and Agriculture",
+      "D": "Nigerian Association of Chambers of Commerce, Industries, Mines and Agriculture"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "For the establishment of a powerful consumers’ association in Nigeria to exist, there must be",
+    "options": {
+      "A": "financial and moral support from the public",
+      "B": "honest and committed leadership",
+      "C": "allocation of goods from the producers",
+      "D": "freedom from external influence"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following is the most important business resource?",
+    "options": {
+      "A": "Money",
+      "B": "Management",
+      "C": "Materials",
+      "D": "Manpower"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The harmonious relationship among the various units in an organization is ensured through",
+    "options": {
+      "A": "co-ordination",
+      "B": "motivation",
+      "C": "planning",
+      "D": "leadership"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The principle of span of control stipulates that",
+    "options": {
+      "A": "an employee should report to only one superior",
+      "B": "managers must demand accountability from their subordinates",
+      "C": "resources have to be economized within the various divisions",
+      "D": "the number of employees reporting to one superior should be kept to a workable maximum"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following makes other functions of business its appendages?",
+    "options": {
+      "A": "Production",
+      "B": "Marketing",
+      "C": "Finance",
+      "D": "Personnel"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The use of computers in the modern banking industry is a reflection of",
+    "options": {
+      "A": "competitive development",
+      "B": "scientific development",
+      "C": "economic development",
+      "D": "technological development"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "When an oil exploring and mining company builds a health center in one of the communities where it operates, such a company is",
+    "options": {
+      "A": "currying favor from local people",
+      "B": "finding a way to spend excess profits",
+      "C": "fulfilling part of its social responsibility",
+      "D": "investing its idle funds"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The West African Clearing House became legally operational on",
+    "options": {
+      "A": "1st July, 1976",
+      "B": "25th June, 1975",
+      "C": "14th March, 1975",
+      "D": "3rd May, 1974"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The Lake Chad Basin Commission was founded to enable member states",
+    "options": {
+      "A": "expand the volume of water in the Lake for fishing activity",
+      "B": "increase navigational activities on the lake",
+      "C": "dam the lake for electricity and agricultural purposes",
+      "D": "co-ordinate their efforts in managing the use of the lake’s resources"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Who said this, ‘there shall be neither dew nor rain these years except by my word’?",
+    "options": {
+      "A": "Elisha",
+      "B": "Ezekiel",
+      "C": "Elijah",
+      "D": "Obadiah",
+      "E": "Nehemiah"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "In the case before Solomon over the dead and the living child, the mother of the dead child supported",
+    "options": {
+      "A": "giving the living child to her opponent",
+      "B": "killing the living child",
+      "C": "joint ownership of the living child",
+      "D": "King Solomon having the living child",
+      "E": "state ownership of the living child"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Before Moses died, God appointed ... to succeed him.",
+    "options": {
+      "A": "Joshua",
+      "B": "Aaron",
+      "C": "Eleazar",
+      "D": "Balaam",
+      "E": "Manasseh"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The treatment for those bitten by the fiery serpent was to",
+    "options": {
+      "A": "drink from the Red Sea",
+      "B": "look at the bronze serpent",
+      "C": "fast for seven days",
+      "D": "call upon the Lord",
+      "E": "repent"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "In order that Benjamin might be brought to Egypt, Joseph detained",
+    "options": {
+      "A": "Reuben",
+      "B": "Levi",
+      "C": "Judah",
+      "D": "Simeon",
+      "E": "Zebulon"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "When Joseph’s brother came to him in Egypt, he said to them, ‘You are...’",
+    "options": {
+      "A": "spies",
+      "B": "robbers",
+      "C": "traitors",
+      "D": "sinners",
+      "E": "war-mongers"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Sarah gave birth to...in her old age.",
+    "options": {
+      "A": "Joseph",
+      "B": "Isaac",
+      "C": "Jacob",
+      "D": "Simeon",
+      "E": "Benjamin"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "As a condition of his covenant with God, Abraham had to",
+    "options": {
+      "A": "circumcise every male",
+      "B": "sacrifice to God every month",
+      "C": "keep the Sabbath",
+      "D": "pray to God daily",
+      "E": "recite the Shema"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "What was the condition of the earth before the creation of the world?",
+    "options": {
+      "A": "The earth was without form and void",
+      "B": "There was a firmament above the earth",
+      "C": "Light infrequently penetrated the earth",
+      "D": "The heaven was very close to the earth",
+      "E": "The earth was inhabited by angels and spirits"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "God wanted to destroy the world because",
+    "options": {
+      "A": "Adam and Eve disobeyed him",
+      "B": "Cain killed Abel his brother",
+      "C": "the sons of God were taking the daughters of men as wives",
+      "D": "the people made a tower of Babel to get to heaven",
+      "E": "the earth was filled with violence"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "What did Adonijah do to show that he feared Solomon? He",
+    "options": {
+      "A": "begged Solomon for forgiveness",
+      "B": "promised Solomon loyal support",
+      "C": "caught hold of the horns of the altar",
+      "D": "ran into the Temple",
+      "E": "sent messengers to Solomon asking for a place of honour"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Where did Solomon get the timber for his building?",
+    "options": {
+      "A": "Egypt",
+      "B": "Jerusalem",
+      "C": "Phoenicia",
+      "D": "Lebanon",
+      "E": "Beersheba"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "According to Jeremiah’s prophecy, the domination of nations by Nebuchadnezzar was",
+    "options": {
+      "A": "against the wish of God",
+      "B": "part of the divine purpose",
+      "C": "the result of his military might",
+      "D": "the result of the wickedness of nations",
+      "E": "the result of his righteousness and belief in God"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Ezekiel was ordered to eat... and then go to speak to the house of Israel.",
+    "options": {
+      "A": "honey",
+      "B": "locusts",
+      "C": "bread",
+      "D": "fish",
+      "E": "a scroll"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The place where Abraham was asked to sacrifice Isaac was",
+    "options": {
+      "A": "Moriah",
+      "B": "Sinai",
+      "C": "Bethel",
+      "D": "Tabor",
+      "E": "Zion"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The one who was to be the wife of Isaac was known",
+    "options": {
+      "A": "by her coming to the well to draw water",
+      "B": "because she was a descendant of Abraham’s brother",
+      "C": "because she said ‘Drink, and I will water your camels’",
+      "D": "because her name was Rebecca",
+      "E": "by her height and beauty"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Achan was",
+    "options": {
+      "A": "one of the spies who visited Rahab in Jericho",
+      "B": "one of the two men who prophesied in the camp in the wilderness",
+      "C": "one of the judges of Israel",
+      "D": "the one who took some of the devoted things when Jericho fell",
+      "E": "the king of the Amalekites whom Samuel hewed into pieces"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "How is it you were not afraid to put forth your hand to destroy the Lord’s anointed? was said by",
+    "options": {
+      "A": "Elijah to Ahab when Ahab sought to kill him",
+      "B": "David to the Amalekite who claimed to have killed Saul",
+      "C": "Joab to Absalom when the latter rebelled against David",
+      "D": "David to Saul when Saul attacked him with a spear",
+      "E": "David to Goliath"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The prophet regularly addressed as ‘son of man’ was",
+    "options": {
+      "A": "Jeremiah",
+      "B": "Ezekiel",
+      "C": "Isaiah",
+      "D": "Amos",
+      "E": "Hosea"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "What was the last miracle God performed before the Israelites were released from Egypt?",
+    "options": {
+      "A": "Thick darkness brought about by the hot wind ‘Khamisin’",
+      "B": "The pollution of the Nile",
+      "C": "The slaughter of all the male children",
+      "D": "The plague of locusts",
+      "E": "The slaughter of the first born"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Who was the prophet who proved on Mount Carmel that Yahweh is greater than Baal?",
+    "options": {
+      "A": "Elijah",
+      "B": "Elisha",
+      "C": "Nathan",
+      "D": "Hosea",
+      "E": "Amos"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "On the third day of creation God made",
+    "options": {
+      "A": "light",
+      "B": "the firmament",
+      "C": "the earth",
+      "D": "animals",
+      "E": "man"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The Lord said to Moses: Cut two tablets of stone like the first; and I will write upon the tablets the words that were upon the first tablets which you broke. On what occasion was this said?",
+    "options": {
+      "A": "At the renewal of the Covenant",
+      "B": "During the election of Aaron",
+      "C": "Just before the election of Joshua",
+      "D": "After the first fall of Manna from heaven",
+      "E": "Shortly before the conquest of Jericho"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The city of Jericho was captured by the Israelites",
+    "options": {
+      "A": "after a fierce battle lasting seven days",
+      "B": "because the army of the city was betrayed by some of its soldiers",
+      "C": "because the defense system was very weak",
+      "D": "at the blast of the trumpets of the priests",
+      "E": "because famine had broken out in the city and the inhabitants surrendered because of hunger"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The call of Isaiah took place",
+    "options": {
+      "A": "on the return from the Babylonian captivity",
+      "B": "in the year of the death of King Uzziah",
+      "C": "during the dedication of the temple by king Solomon",
+      "D": "shortly before the rise of the Maccabees",
+      "E": "after David had completely defeated the Philistines"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "When Zechariah doubted the announcement of the birth of John he",
+    "options": {
+      "A": "fell down and fainted",
+      "B": "was struck dumb",
+      "C": "rebuked the angel Gabriel",
+      "D": "knelt down and prayed",
+      "E": "told his wife about it"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Herod wanted to kill the child Jesus because",
+    "options": {
+      "A": "he thought he would become a prophet",
+      "B": "he learnt that he was born king of the Jews",
+      "C": "the wise men worshipped Jesus",
+      "D": "he was born of a virgin",
+      "E": "he was born in a manger"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "What is the main lesson of the parable of the prodigal son?",
+    "options": {
+      "A": "Parents must not be partial",
+      "B": "A son should always obey his father",
+      "C": "God forgives those who sincerely repent",
+      "D": "One should not be wasteful",
+      "E": "Brothers should love each other"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "‘These men who have turned the world upside down have come here also, and Jason has received them. Which town is referred to here?",
+    "options": {
+      "A": "Tarsus",
+      "B": "Ephesus",
+      "C": "Corinth",
+      "D": "Thessalonica",
+      "E": "Athens"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "‘And you, child, will be called the prophet of the Most High’, refers to",
+    "options": {
+      "A": "Samuel",
+      "B": "Jesus",
+      "C": "Jeremiah",
+      "D": "John the Baptist",
+      "E": "Moses"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The parable of the mustard seed teaches that",
+    "options": {
+      "A": "the kingdom of God is invisible",
+      "B": "although the kingdom of God is for all, very few enter it",
+      "C": "the kingdom of God will expand world-wide from what appears to be an insignificant beginning",
+      "D": "it is not certain when the kingdom of God will come",
+      "E": "the kingdom of God is within us"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "When the women got to the tomb of Jesus they found the stone rolled away and",
+    "options": {
+      "A": "saw Jesus coming out of the tomb",
+      "B": "Jesus was no longer in the tomb",
+      "C": "Jesus was sitting in the tomb",
+      "D": "immediately saw a vision of Jesus",
+      "E": "saw an angel singing hallelujah"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "‘You shall be my witnesses in Jerusalem and in all Judea and ... and to the end of the earth.",
+    "options": {
+      "A": "Rome",
+      "B": "Antioch",
+      "C": "Damascus",
+      "D": "Samaria",
+      "E": "Israel"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Paul was first arrested in Jerusalem because he",
+    "options": {
+      "A": "brought Greeks into the temple",
+      "B": "became a Christian",
+      "C": "preached Christ in the temple",
+      "D": "spoke against the temple",
+      "E": "preached against circumcision"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which country in Africa provided Jesus with a refuge when Herod sought to destroy him?",
+    "options": {
+      "A": "Algeria",
+      "B": "Egypt",
+      "C": "Morocco",
+      "D": "Ethiopia",
+      "E": "Libya"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "‘After me comes he who is mightier than I, the thong of whose sandals I am not worthy to stoop down and untie’. Who said this?",
+    "options": {
+      "A": "Jesus Christ",
+      "B": "Mary Magdalene",
+      "C": "Mark",
+      "D": "John the Baptist",
+      "E": "The annunciation angel"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Who addressed Jesus at Jericho, saying, ‘Jesus, son of David, have mercy on me?’",
+    "options": {
+      "A": "Bartimaeus the blind beggar",
+      "B": "Simon the leper",
+      "C": "Simon of Cyrene",
+      "D": "James the son of Zebedee",
+      "E": "Peter the Apostle"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "By whom did the Lord heal the blindness of Paul?",
+    "options": {
+      "A": "Ananias",
+      "B": "Cephas",
+      "C": "John Mark",
+      "D": "Silas",
+      "E": "Timothy"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Who insisted in his speech that God does not dwell in houses made with hands and that it was wrong for Solomon to have built a house for Him?",
+    "options": {
+      "A": "Peter",
+      "B": "James",
+      "C": "Paul",
+      "D": "Matthew",
+      "E": "Stephen"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "‘The Holy Spirit will come upon you and the power of the Most High will overshadow you; therefore the child to be born will be called holy, the Son of God’. This was said by the angel Gabriel to",
+    "options": {
+      "A": "Elizabeth",
+      "B": "Zechariah",
+      "C": "Mary",
+      "D": "Joseph",
+      "E": "The Shepherds"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "‘But I say to you that hear, love your enemies, do good to those who hate you, bless those who curse you, pray for those who abuse you’. Jesus said this",
+    "options": {
+      "A": "on the road to Calvary",
+      "B": "on the road to Emmaus",
+      "C": "on the road to Jerusalem",
+      "D": "during the Transfiguration",
+      "E": "during the Sermon on the Mount"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "What did the Apostles do when complaints were made to them that some sections of the new Christian community were not being supplied with their needs for sustenance?",
+    "options": {
+      "A": "gave out more money for buying food",
+      "B": "said that they had neither gold nor silver",
+      "C": "appointed seven deacons to undertake the care of the new Christians",
+      "D": "appointed the Apostles: James, Peter and John to oversee the supply of provisions to the new Christians",
+      "E": "decided to call a council in Jerusalem to look into the matter"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "When Paul came to Rome, the first set of people to whom he preached were the",
+    "options": {
+      "A": "Romans",
+      "B": "Jews",
+      "C": "Greeks",
+      "D": "Samaritans",
+      "E": "Corinthians"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "‘Blessed are you among women and blessed is the fruit of your womb’. This was said by",
+    "options": {
+      "A": "the angel Gabriel",
+      "B": "Simeon",
+      "C": "Anna",
+      "D": "Elizabeth",
+      "E": "Zechariah"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Jesus was led into the wilderness by",
+    "options": {
+      "A": "the devil",
+      "B": "the Holy Spirit",
+      "C": "Satan",
+      "D": "hunger",
+      "E": "the angel Gabriel"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "And he came to ... where he had been brought up; and, as his custom was, he went into the synagogue on the Sabbath Day, and stood up to read. Identify the missing place in the above text.",
+    "options": {
+      "A": "Jerusalem",
+      "B": "Bethlehem",
+      "C": "Nazareth",
+      "D": "Capernaum",
+      "E": "Bethany"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "‘Therefore in the resurrection whose wife shall she be of the seven for they all had her? This question was put to Jesus by the",
+    "options": {
+      "A": "Pharisees",
+      "B": "Scribes",
+      "C": "Chief Priests",
+      "D": "Sadducees",
+      "E": "Sanhedrin"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Pilate gave Jesus to the Jews to be crucified because",
+    "options": {
+      "A": "he found Jesus guilty of the charges",
+      "B": "Jesus refused to defend himself",
+      "C": "the Jews gave him money",
+      "D": "Jesus did not answer him",
+      "E": "the Jews brought pressure upon him"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Paul was converted so that he might",
+    "options": {
+      "A": "stop persecuting the Apostles",
+      "B": "help Peter in the work",
+      "C": "not be killed for his sins",
+      "D": "bear the name of the Lord before the Gentiles",
+      "E": "see visions"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Paul and Silas were imprisoned at",
+    "options": {
+      "A": "Athens",
+      "B": "Philippi",
+      "C": "Antioch"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following items is NOT included in measuring national income by the income approach?",
+    "options": {
+      "A": "A. Wages and salaries of public servants",
+      "B": "B. Student grants and scholarships.",
+      "C": "C. Profits of companies.",
+      "D": "D. Income earned by self employed persons such as lawyers.",
+      "E": "E. Rents on property."
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "A down ward sloping demand curve intersects a fixed supply curve. A shift of this demand curve to the right implies that",
+    "options": {
+      "A": "A. both price and quantity will increase",
+      "B": "B. only price increase",
+      "C": "C. only quantity increase",
+      "D": "D. the price remains constant",
+      "E": "E. the price falls."
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following items is NOT an argument for locating industries in rural areas?",
+    "options": {
+      "A": "A. Rural areas supply agricultural raw material.",
+      "B": "B. The pace of development will be quickened in rural areas.",
+      "C": "C. Employment will be provided for rural inhabitants.",
+      "D": "D. Capital is easily available in rural areas.",
+      "E": "E. Suitable humid climate is sometimes found in rural areas."
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The curves D0D0 and S0S0 are the demand and supply curves respectively. What happens government subsidizes producers in order to boost output?",
+    "options": {
+      "A": "A. The supply curve will shift S0S0 to S2S2",
+      "B": "B. The supply curve will shift from S0S0 to S1S1",
+      "C": "C. The supply curve will shift from S2S2 to S1S1",
+      "D": "D. The supply curve will shift from S1S1 to S0S0",
+      "E": "E. The demand curve will shift from D0D0 to D1D1"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The natural growth rate of a population is the",
+    "options": {
+      "A": "A. Sum of the birth rate and the death rate",
+      "B": "B. Sum of the birth rate and the net migration rate",
+      "C": "C. Birth rate minus the death rate",
+      "D": "D. Birth rate divided by the net migration",
+      "E": "E. Death rate minus the net migration."
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following sets fully represents factor of production?",
+    "options": {
+      "A": "A. Sunlight, machinery, man, land",
+      "B": "B. Land, labour, capital, enterprise technology",
+      "C": "C. Capital, technology, ideas, market, land.",
+      "D": "D. Land, water, weather.",
+      "E": "E. Money, market, middlemen."
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Based on the above production possibilities table, the real cost of a unit of food when alternative R is selected is",
+    "options": {
+      "A": "A. One unit of shelter",
+      "B": "B. Three units of shelter",
+      "C": "C. One third of a unit of shelter",
+      "D": "D. Six units of shelter",
+      "E": "E. Two units of shelter."
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The concept of economic efficiency primarily refers to",
+    "options": {
+      "A": "A. Obtaining the maximum output from available resources at the lowest possible cost",
+      "B": "B. Conservation of our petroleum resources",
+      "C": "C. Equity in the distribution of the nation’s wealth",
+      "D": "D. Producing without waste",
+      "E": "E. The limited wants unlimited resources dilemma"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "If successive units of labour are added to a piece of land while capital and technology remain constant, a point will be reached in the level of production when each added unit of labour will add less to the output than previous units of labour.",
+    "options": {
+      "A": "A. The productivity of labour",
+      "B": "B. The law of diminishing marginal utility",
+      "C": "C. The law of diminishing returns",
+      "D": "D. The concept of factor intensity",
+      "E": "E. Labour intensive production."
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "In perfect competition a firm’s price is equal to its marginal revenue which is again equal to average revenue. This firm maximizes its profits when its marginal cost (MC) is equal to price (p). Which of the curves in the diagram below represents the firm’s marginal cost (MC)?",
+    "options": {
+      "A": "A. Curve I",
+      "B": "B. Curve II",
+      "C": "C. Curve III",
+      "D": "D. Curve IV",
+      "E": "E. Curve I and III"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "A Nigerian household’s demand curve for semovita is downward sloping because",
+    "options": {
+      "A": "A. The demand for semovita is high",
+      "B": "B. The local markets are flooded with semovita",
+      "C": "C. It is produced in Nigeria",
+      "D": "D. Every household can afford to buy semovita",
+      "E": "E. Higher prices attract lower quantities while lower prices attract larger quantities"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "What is the market equilibrium price?",
+    "options": {
+      "A": "A. N5.00",
+      "B": "B. N8.00",
+      "C": "C. N9.00",
+      "D": "D. N7.00",
+      "E": "E. N6.00"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Marginal cost curve intersects average cost curve",
+    "options": {
+      "A": "A. From above at its lowest point",
+      "B": "B. From below before the lowest point",
+      "C": "C. From below at its lowest point",
+      "D": "D. From below after the lowest point",
+      "E": "E. At zero point"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Palm oil industry is located in Bendel State because the state",
+    "options": {
+      "A": "A. Imports raw material for palm oil industry",
+      "B": "B. Is a palm tree growing area",
+      "C": "C. Soil is unsuitable for other crops",
+      "D": "D. Government does not engage land for other crops",
+      "E": "E. Land is suitable for oil"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The meaning of ‘wage-price spiral’ is",
+    "options": {
+      "A": "A. Demand pull and cost push inflation pulling each other in different directions",
+      "B": "B. Demand pull and cost push inflation intensifying each other",
+      "C": "C. Both of them bringing about a reduction in the price level",
+      "D": "D. That demand pull and cost push inflation increase employment",
+      "E": "E. That wages and prices are rising at a proportional rate"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "In an inflationary period which of the following statement is NOT true?",
+    "options": {
+      "A": "A. Wages rise simultaneously with prices",
+      "B": "B. The purchasing power of money diminishes",
+      "C": "C. More money runs after a limited quantity goods",
+      "D": "D. Money supply increases",
+      "E": "E. Aggregate real demand exceeds aggregate real supply"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Retailers in an economy perform the function of",
+    "options": {
+      "A": "A. Production",
+      "B": "B. Exchange",
+      "C": "C. Distribution",
+      "D": "D. Hoarding",
+      "E": "E. Investment"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "In a sole proprietorship the decisions are made by the",
+    "options": {
+      "A": "A. Government",
+      "B": "B. Board of directors",
+      "C": "C. Management",
+      "D": "D. Shareholders’ conference",
+      "E": "E. Owner"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following enterprises does NOT pursue the sole objective of profit maximization?",
+    "options": {
+      "A": "A. Roads Nigeria Ltd.",
+      "B": "B. Union Bank of Nigeria Ltd.",
+      "C": "C. Nigerian Electric Power Authority",
+      "D": "D. Volkswagen (VW) Nigeria Ltd.",
+      "E": "E. Kingsway Nigeria Ltd."
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Public expenditure creates expansionary effects in the economy when it is",
+    "options": {
+      "A": "A. In excess of government revenue",
+      "B": "B. Channelled into capital projected",
+      "C": "C. Diverted into imports",
+      "D": "D. Financed through oil revenue",
+      "E": "E. Completely financed through part of the year total collection taxes."
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The maintenance of general economic stability in the country necessarily relies heavily on",
+    "options": {
+      "A": "A. Federal fiscal policy",
+      "B": "B. Coordinated federal, state and local fiscal policies",
+      "C": "C. Tax and revenue policies of state governments",
+      "D": "D. Federal grants to state and local governments",
+      "E": "E. Federal grants to local governments"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The supply of loanable funds is significantly influenced by",
+    "options": {
+      "A": "A. Commercial banks",
+      "B": "B. Mortgage banks",
+      "C": "C. Financial intermediaries",
+      "D": "D. The Central Bank",
+      "E": "E. Insurance companies"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following are direct taxes?",
+    "options": {
+      "A": "A. Sales taxes",
+      "B": "B. Excise duties",
+      "C": "C. Income and company taxes",
+      "D": "D. Tariff duties",
+      "E": "E. Commodity taxes"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Division of labour has many advantages. Notwithstanding, it is greatly limited by",
+    "options": {
+      "A": "A. Monotony of work",
+      "B": "B. Decline of craftmanship",
+      "C": "C. Risk of unemployment",
+      "D": "D. Extent of market demand",
+      "E": "E. Boredom"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "In the above diagram P1S is a supply curve for a manufactured good. It shows that",
+    "options": {
+      "A": "A. When price is Po1 quantity supplied is infinitely elastic",
+      "B": "B. The higher the price the greater the quantity supplied",
+      "C": "C. The higher the price the lower the quantity supplied",
+      "D": "D. When price is zero quantity supplied becomes infinite",
+      "E": "E. When price is infinite quantity supplied becomes zero"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "In the event of a limited liability company going into liquidation each",
+    "options": {
+      "A": "A. Shareholder may lose the maximum of the amount he has invested",
+      "B": "B. Shareholder loses nothing",
+      "C": "C. Shareholder loses everything including his house",
+      "D": "D. Shareholder’s liability becomes unlimited",
+      "E": "E. Shareholder will lose the amount he has invested plus a proportion of his bank account"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "A greater burden of the taxes on essential goods is borne by the",
+    "options": {
+      "A": "A. middle income group",
+      "B": "B. Higher income group",
+      "C": "C. Lower income group",
+      "D": "D. People falling between the middle and higher income group",
+      "E": "E. Top few richest people of the country."
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Comparative cost doctrine of international trade means specialization in production",
+    "options": {
+      "A": "A. According to absolute cost advantage",
+      "B": "B. According to absolute cost disadvantages",
+      "C": "C. According to Comparative cost disadvantages",
+      "D": "D. According to comparative cost advantages",
+      "E": "E. On the basis of the availability of labour"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The meaning of ‘Dumping’ is selling goods in a foreign market",
+    "options": {
+      "A": "A. At a price below that received in the home market",
+      "B": "B. At a price higher than that received in the home market",
+      "C": "C. At a price equal to the cost price in the home market",
+      "D": "D. In order to encourage indigenous producers",
+      "E": "E. At a price equal to the selling price in the home market"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Disequilibrium in the balance of payments means",
+    "options": {
+      "A": "A. Imports of the country exceeding its exports",
+      "B": "B. Overall deficit or surplus in the current account and capital account of the balance of payments",
+      "C": "C. Capital flowing out of the country exceeds the capital flowing into the country",
+      "D": "D. Deficit in the trade balance",
+      "E": "E. Export earnings exceed cost of imports."
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Petroleum ‘glut’ in international trade means",
+    "options": {
+      "A": "A. A fall in petroleum production",
+      "B": "B. An over supply of petroleum",
+      "C": "C. A higher petroleum price offered by the buyer",
+      "D": "D. A higher petroleum price demanded by the seller",
+      "E": "E. Higher prices for the consumption of petroleum"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "International trade is necessary because",
+    "options": {
+      "A": "A. No country can live in economic isolation",
+      "B": "B. Different countries are differently endowed in natural and man-made resources",
+      "C": "C. Some countries have comparative costs advantage in the production of particular commodities over other countries",
+      "D": "D. The world demand for and supply of various categories of commodities is expanding very fast",
+      "E": "E. Countries want to build up their foreign exchange reserves."
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Mono-product economies are those that",
+    "options": {
+      "A": "A. Have a rich cultural heritage",
+      "B": "B. Produce only raw materials",
+      "C": "C. Live from the export of their raw products",
+      "D": "D. Produce one main commodity",
+      "E": "E. Specialize in agriculture industries"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The quickest way of achieving an economic union on a regional basis is to remove all",
+    "options": {
+      "A": "A. Currency barriers",
+      "B": "B. Language barriers",
+      "C": "C. Political barriers",
+      "D": "D. Customs barriers",
+      "E": "E. Legal barriers"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "If an economy is growing at an annual rate of 7% and 4% of it is known to be due to the improvements in labour and capital combined, the balance of 3% is usually due to",
+    "options": {
+      "A": "A. Land and related factors",
+      "B": "B. Abundance of natural resources",
+      "C": "C. Level of human capital",
+      "D": "D. Technical progress or other factors",
+      "E": "E. The discipline of political leaders"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "A major function of middlemen in Nigeria is the distribution of",
+    "options": {
+      "A": "A. Commodities to all consumers regardless of income",
+      "B": "B. Commodities to consuming centres and the collection of money income to producing centres",
+      "C": "C. Economic welfare to all",
+      "D": "D. Wealth to all",
+      "E": "E. Poverty within the society"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "When a government owns enterprises a number of advantages arise. Which of the following is NOT one of such advantages?",
+    "options": {
+      "A": "A. More capital is provided",
+      "B": "B. Pricing policy may be in the interest of consumers",
+      "C": "C. Government workers may be indifferent towards the public",
+      "D": "D. Infrastructures are rapidly developed",
+      "E": "E. Income may be more evenly distributed"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following is NOT an advantage of localization of industries?",
+    "options": {
+      "A": "A. Reaping of external economies",
+      "B": "B. Development of a pool of skilled labour for the industry",
+      "C": "C. Development of subsidiary industries",
+      "D": "D. Development of organized markets",
+      "E": "E. Growth of conurbations"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The monetary system that requires double coincidence of wants is known as",
+    "options": {
+      "A": "A. The gold standard",
+      "B": "B. Barter",
+      "C": "C. The commodity system",
+      "D": "D. The gold exchange standard",
+      "E": "E. The cheque system"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "The effect of emigration on a country’s population, all other things remaining equal, is to",
+    "options": {
+      "A": "A. Increase its size",
+      "B": "B. Cause overpopulation",
+      "C": "C. Increase its growth rate",
+      "D": "D. Reduce the proportion of children",
+      "E": "E. Reduce its size"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Money performs a number of functions. ONE of these functions makes it possible for any person to provide for old age. Because of that particular function, money is regarded as a",
+    "options": {
+      "A": "A. Medium of exchange",
+      "B": "B. Measure of value",
+      "C": "C. Unit of account",
+      "D": "D. Store of value",
+      "E": "E. Standard for deferred payments"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Agriculture plays a dominant role in West Africa economies because",
+    "options": {
+      "A": "A. The Green Revolution in Nigeria is agricultural",
+      "B": "B. It supplies all the foodstuff consumed in West Africa",
+      "C": "C. There are large plantations of cocoa, groundnut and palm oil in West Africa",
+      "D": "D. It is the main source of revenue in Nigeria",
+      "E": "E. It employs more than 50% of the total labour force in West Africa"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Which of the following defines Economics most comprehensively?",
+    "options": {
+      "A": "A. Buying and selling",
+      "B": "B. Organization of industries",
+      "C": "C. Study of human behaviour in the allocation of scarce resources",
+      "D": "D. National development planning and budgeting",
+      "E": "E. Banking and insurance"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Age structure in Nigeria is such that the working age-group is in the years",
+    "options": {
+      "A": "A. 1-15",
+      "B": "B. 15-65",
+      "C": "C. 30-40",
+      "D": "D. 40-65",
+      "E": "E. 65 and above"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "NEPA as a public corporation is",
+    "options": {
+      "A": "A. A power-generating industry in Nigeria",
+      "B": "B. Organized in a perfectly competitive market",
+      "C": "C. A duopoly",
+      "D": "D. A monopolistically competitive industry",
+      "E": "E. A monopoly"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Full employment is a situation in which",
+    "options": {
+      "A": "A. Every adult is employed",
+      "B": "B. All adults who can work are employed",
+      "C": "C. All persons who have attained the age of 15 years and above are employed",
+      "D": "D. Only the disabled are not employed",
+      "E": "E. All those who are able and eligible to work can find employment"
+    },
+    "answer": "E",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "When demand is elastic, it means that consumer",
+    "options": {
+      "A": "A. React more proportionately to price change",
+      "B": "B. Are not sensitive to price change",
+      "C": "C. Will stop buying when price increases",
+      "D": "D. React less proportionately to price change",
+      "E": "E. React equally to price change"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Demand for a factor of production is",
+    "options": {
+      "A": "A. A composite demand",
+      "B": "B. A joint demand",
+      "C": "C. A derived demand",
+      "D": "D. An elasticity of demand",
+      "E": "E. Cross-elasticity of demand"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Differentiated product is the characteristic feature of",
+    "options": {
+      "A": "A. Perfect competition",
+      "B": "B. Pure competition",
+      "C": "C. Monopolistic competition",
+      "D": "D. Monopoly",
+      "E": "E. Oligopoly"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null
+  },
+  {
+    "source": "hf:remi54/Jamb-ai-dataset",
+    "exam": "OTHER",
+    "subject": null,
+    "year": null,
+    "question": "Nigeria is currently implementing the",
+    "options": {
+      "A": "A. Third development plan",
+      "B": "B. Second development plan",
+      "C": "C. Fourth development plan",
+      "D": "D. Fifth development plan",
+      "E": "E. First development plan"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null
+  }
+]

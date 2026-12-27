@@ -1,0 +1,1928 @@
+[
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Which of the following describes a trial balance?",
+    "options": {
+      "A": "It is a special account",
+      "B": "It is a list of balances in the books",
+      "C": "It reveals the financial position of a business",
+      "D": "It shows all the entries in the books of a business"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "51b4039a-79a4-4079-b2c5-5edacfbb6065"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2015,
+    "question": "Which of the following statements may be true about the behaviour of the candidates in the diagram?",
+    "options": {
+      "A": "The candidates are doing what is ethical",
+      "B": "Candidates involved in malpractice should be banned for life",
+      "C": "Their action can also affect innocent candidates",
+      "D": "Their misconduct will guarantee a reliable certificate"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "93a69dce-98c6-4f62-8467-d31d721d10b6"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "christian-religious-studies",
+    "year": 2015,
+    "question": "On the fourth day, God created the sun, moon and stars for the following purposes except.",
+    "options": {
+      "A": "to separate the day from the night.",
+      "B": "for signs of seasons, days and years.",
+      "C": "to give light upon the earth.",
+      "D": "to dry up flood from the face of the earth"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "83f17bb0-29a8-4fa4-999b-65ec6becc69a"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "literature-in-english",
+    "year": 2015,
+    "question": "A speech in a play in which a character speaks his or her thoughts alone is",
+    "options": {
+      "A": "monologue",
+      "B": "an aside",
+      "C": "a soliloquy",
+      "D": "an epilogue"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "3f6d9967-493f-4de8-b56f-d7dd775d8f97"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "insurance",
+    "year": 2015,
+    "question": "Insurance against risk is possible because of the law of",
+    "options": {
+      "A": "large numbers",
+      "B": "few numbers",
+      "C": "inverse proportion",
+      "D": "diminishing returns"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "274da602-4ba7-4622-8631-0446970ed8a2"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Which of the following is not a feature of accounting information?",
+    "options": {
+      "A": "Affordability",
+      "B": "Timeliness",
+      "C": "Accuracy",
+      "D": "Completeness"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "ac3a0897-3bca-4e81-8304-dc7ccb1683ee"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2015,
+    "question": "Based on the above diagram, the candidates would not have cheated if",
+    "options": {
+      "A": "they were well-spaced",
+      "B": "there was an invigilator",
+      "C": "they were hardworking",
+      "D": "there was nobody to copy from"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "951e4de2-9f20-47bb-93bc-d22636ae3179"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "christian-religious-studies",
+    "year": 2015,
+    "question": "Which of the following was not a river flowing from the Garden of Eden?",
+    "options": {
+      "A": "Gibon",
+      "B": "Tigris",
+      "C": "Euphrates",
+      "D": "Kishon"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "f7c7c469-e677-428e-8b9c-e00a9dbfd589"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "literature-in-english",
+    "year": 2015,
+    "question": "In Literature, repetition is used essentially for",
+    "options": {
+      "A": "rhyme",
+      "B": "suspense",
+      "C": "allusion",
+      "D": "emphasis"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "1023972b-5481-466c-ac14-f3c4fe261994"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "insurance",
+    "year": 2015,
+    "question": "Which  of  the  following  is  not  a  component  of  an insurance policy?",
+    "options": {
+      "A": "Signature clause",
+      "B": "Particular clause",
+      "C": "Recital clause",
+      "D": "Operative clause"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "1986b182-ef81-47b5-b07d-a3e150a68e98"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Which of the following is the equation for determining net profit or loss from the records of a firm?",
+    "options": {
+      "A": "Closing Capital - Drawings - Capital Introduced",
+      "B": "Opening Capital + Drawings - Closing Capital",
+      "C": "Closing Capital + Opening Capital - Drawings",
+      "D": "Closing Capital + Drawings - Opening Capital"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "428600f2-2289-4b96-8434-bc033c1ec68c"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2015,
+    "question": "In which year did the United Nations General Assembly adopt the Universal Declaration of Human Rights?",
+    "options": {
+      "A": "1945",
+      "B": "1946",
+      "C": "1947",
+      "D": "1948"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "cefc679e-a9e8-40ec-a7ed-c3d85663d6c2"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "christian-religious-studies",
+    "year": 2015,
+    "question": "When Eve was about to be created, God did all the following except.",
+    "options": {
+      "A": "causing a deep sleep to fall on Adam",
+      "B": "taking a rib from Adam’s side.",
+      "C": "covering where he removed the rib with a bone.",
+      "D": "using the rib to create Eve"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "50863999-c3f2-4b73-b1cd-5422cceb30fe"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "literature-in-english",
+    "year": 2015,
+    "question": "The pattern of poem without reference to its content is referred to as the",
+    "options": {
+      "A": "limerick",
+      "B": "metre",
+      "C": "free verse",
+      "D": "form"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "4ba2d468-e626-4965-ab8a-bfeeec150b3a"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "insurance",
+    "year": 2015,
+    "question": "Which of the following is a component of premium in insurance?",
+    "options": {
+      "A": "Margin",
+      "B": "Reserve",
+      "C": "Funds",
+      "D": "Capital"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "8a731872-605e-4696-8ae6-20832f86dac3"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Purchase invoice is first entered in the",
+    "options": {
+      "A": "purchases account",
+      "B": "cash book",
+      "C": "sales journal",
+      "D": "purchase journal"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "4535a24d-1307-4dff-a7f9-72a9b3e64d78"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2015,
+    "question": "Two forms of road signs are regulatory and",
+    "options": {
+      "A": "punitive",
+      "B": "informative",
+      "C": "persuasive",
+      "D": "inhibitive"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "7fff2a49-b146-4d1a-b9e3-9a2440866267"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "christian-religious-studies",
+    "year": 2015,
+    "question": "“You shall be my own possession among all peoples” God made this promise to the Israelites on condition that they",
+    "options": {
+      "A": "drove the Canaanite out of the land",
+      "B": "kept away from foreign women",
+      "C": "obeyed God’s voice and kept His covenant",
+      "D": "taught their children to obey God"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "94fa28ef-80c8-4a9b-a03d-bebe5b2764e8"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "literature-in-english",
+    "year": 2015,
+    "question": "The performers in a play constitute the",
+    "options": {
+      "A": "chorus",
+      "B": "characters",
+      "C": "audience",
+      "D": "cast"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "e4b2e3d4-7be1-4b1b-9334-b0c4720dd54f"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "insurance",
+    "year": 2015,
+    "question": "In which of the following classes of insurance is no <em>claim discount</em> applicable?",
+    "options": {
+      "A": "Money insurance",
+      "B": "Marine insurance",
+      "C": "Motor insurance",
+      "D": "Aviation insurance"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "1f7cbbba-7ffd-4a0a-9cf8-10d5c7e66fbf"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Assets acquired is recorded by debiting",
+    "options": {
+      "A": "Asset Account, crediting Cash Account",
+      "B": "Cash Account, crediting Asset Account",
+      "C": "Purchase of Business Account, crediting Sale of Business Account",
+      "D": "Asset Account, crediting Purchase of business Account"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "ad36b759-ef99-465d-9602-17582375f39b"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2015,
+    "question": "Which of the following factors does not affect interpersonal relationship?",
+    "options": {
+      "A": "Communication",
+      "B": "Withdrawal",
+      "C": "Compatibility",
+      "D": "Forgiveness"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "8ff3688f-7f22-4e27-8585-615327e302d6"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "christian-religious-studies",
+    "year": 2015,
+    "question": "Jacob’s special robe for Joseph portrayed him as a",
+    "options": {
+      "A": "Prince",
+      "B": "heir",
+      "C": "prophet",
+      "D": "Pries"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "0a4bfda7-d173-497e-8a85-f9857b193954"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "literature-in-english",
+    "year": 2015,
+    "question": "The stanza is an example of",
+    "options": {
+      "A": "appellation",
+      "B": "apostrophe",
+      "C": "euphemism",
+      "D": "elegy"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "3b9a6c32-435c-40c5-9c25-b2b907236ba2"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "insurance",
+    "year": 2015,
+    "question": "The payment by an insurer to the insured in the event of loss is",
+    "options": {
+      "A": "claim",
+      "B": "premium",
+      "C": "fee",
+      "D": "interest"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "efcc671e-ef1d-4442-9add-cebeadfc236e"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Goods returned to a supplier is",
+    "options": {
+      "A": "debited to Returns outwards account",
+      "B": "credited to Returns outwards account",
+      "C": "debited to Returns inwards account",
+      "D": "credited to Returns inwards account"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "33dbf05f-09f7-476f-870d-52be846d10dc"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2015,
+    "question": "The following cadre of students are the main target for campus cult membership except",
+    "options": {
+      "A": "students from wealthy homes",
+      "B": "students from influential parents",
+      "C": "bold and morally sound students",
+      "D": "wayward and fun-loving students"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "26647647-b80d-4ea2-b49b-7097a6147644"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "christian-religious-studies",
+    "year": 2015,
+    "question": "The names of the sons of Jacob listed in the book of Exodus excluded Joseph because",
+    "options": {
+      "A": "Joseph was represented by his two sons",
+      "B": "the Israelites thought Joseph had died",
+      "C": "the list covered only those who came to Egypt with Jaco",
+      "D": "it was an oversight on the part of the writers"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "543d668b-af9e-4435-a27d-ec145544d6a1"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "literature-in-english",
+    "year": 2015,
+    "question": "Pan is used here as",
+    "options": {
+      "A": "an allusion",
+      "B": "symbol",
+      "C": "irony",
+      "D": "metonymy"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "df69997c-0c13-4f34-98f2-a56835cd6bb2"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "insurance",
+    "year": 2015,
+    "question": "Which of the following is the function of a loss adjuster?",
+    "options": {
+      "A": "Ensures payment of adequate compensation",
+      "B": "Advises the insurer on claim",
+      "C": "Operates with unlimited authority",
+      "D": "Notifies insurer of the loss"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "2f01dc3d-42bd-49b4-9229-531cdf0ad707"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Which of the following is a real account?",
+    "options": {
+      "A": "Plant account",
+      "B": "Salaries account",
+      "C": "Creditors account",
+      "D": "Trading account"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "782cef11-bc80-4bcb-84ee-8533592f4aff"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2015,
+    "question": "The National Agency for Food and Drug Administration and Control (NAFDAC) was established in",
+    "options": {
+      "A": "1993",
+      "B": "1996",
+      "C": "1999",
+      "D": "2001"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "b377de53-d11e-402a-8b78-240cd64ef532"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "christian-religious-studies",
+    "year": 2015,
+    "question": "The boy Moses was hidden for three months because",
+    "options": {
+      "A": "he was destined to become a great leader",
+      "B": "he was attacked by an abominable disease",
+      "C": "Pharaoh feared the growth of the Hebrew population",
+      "D": "Pharaoh had decreed the murder of Hebrew male borns"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "006fe085-e29c-451c-94fa-7bfbbafb9332"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "literature-in-english",
+    "year": 2015,
+    "question": "The rhyme scheme of the stanza is",
+    "options": {
+      "A": "abcabcc",
+      "B": "ababcdd",
+      "C": "babaccc",
+      "D": "bcbccaa"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "067ae740-5d9d-4f0b-9ba6-78de88651a11"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "insurance",
+    "year": 2015,
+    "question": "A fire insurance policy guaranteed by the insured to be in place for a stated period with a particular insurer is granted a _____________",
+    "options": {
+      "A": "no claim discount",
+      "B": "fleet discount",
+      "C": "long - term agreement discount",
+      "D": "plurality discount"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "99ed9717-8be6-465b-b634-ea6de7f09cd8"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "The accounting ledger for goods sold on credit are debit",
+    "options": {
+      "A": "Debtors Account, credit Sales Account",
+      "B": "Creditors Account, credit Sales Account",
+      "C": "Sales Account, credit Debtors Account",
+      "D": "Sales Account, credit Creditors Account"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "79ff8d7f-b40d-429b-8b5e-d21948d66875"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2015,
+    "question": "National Agency for the Prohibition of Traffic in Persons (NAPTIP) is an initiative of",
+    "options": {
+      "A": "Federal Government of Nigeria",
+      "B": "United States Agency for International Development",
+      "C": "Woman Trafficking and Child Labour Eradication \tFoundation",
+      "D": "United Nations Office on Drugs and Crime"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "3780c673-532b-44e2-a175-50c75e636c8d"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "christian-religious-studies",
+    "year": 2015,
+    "question": "The sons of Samuel misused their privileged positions by",
+    "options": {
+      "A": "not allowing the fats of animals to burn first to God",
+      "B": "sleeping with women who came to sacrifice",
+      "C": "bribery and false judgement",
+      "D": "stealing from the offering"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "a8d541d6-f66f-4753-b86b-ef27df2f7138"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "literature-in-english",
+    "year": 2015,
+    "question": "A metrical foot in which a stressed syllable is followed by an unstressed syllable is",
+    "options": {
+      "A": "iambic",
+      "B": "spondaic",
+      "C": "trochaic",
+      "D": "dactylic"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "44439bf7-8b85-4e29-974c-65615e5c7d52"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "insurance",
+    "year": 2015,
+    "question": "A type of re - insurance  where  the re - insurer has  the option  to  accept  or  reject  any  risk  presented  for re-insurance is",
+    "options": {
+      "A": "stop loss",
+      "B": "facultative",
+      "C": "treaty",
+      "D": "excess of loss"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "ff7a6710-5875-4c93-a162-e8db4406e907"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Which of the following is not a book of original entry?",
+    "options": {
+      "A": "Sales journal",
+      "B": "Purchases account",
+      "C": "Cash account",
+      "D": "Return inwards journal"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "15f3fc60-b644-4d06-a399-174c577e6c43"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2015,
+    "question": "World AIDS day is observed on",
+    "options": {
+      "A": "20th May",
+      "B": "30th July",
+      "C": "27th August",
+      "D": "1th December"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "8f7553d6-3c8b-4173-93b0-c4fd7a58cc9e"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "christian-religious-studies",
+    "year": 2015,
+    "question": "“Put me, I pray you, in one of the priest’s places, that I may eat a morsel of bread” Who made this prohecy and to whom was it made?",
+    "options": {
+      "A": "Eli to Hophni and Phinehas",
+      "B": "A man of God to Eli",
+      "C": "Samuel to Eli the priest",
+      "D": "A prophet to Eli’s sons"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "1c49aff8-d8a0-467d-8009-a167970b6063"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "literature-in-english",
+    "year": 2015,
+    "question": "________ is the location of the action of the plot",
+    "options": {
+      "A": "Setting",
+      "B": "Narrative technique",
+      "C": "Point of view",
+      "D": "Characterization"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "97e54190-6217-4c21-afb3-73bfa28327a6"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "insurance",
+    "year": 2015,
+    "question": "A new Nissan car valued at N= 350,000 was used to replace a Peugeot car with a sum insured N= 250.000 in private policy. The Peugeot car enjoys a 25% no claim discount. If the rate of premium is 11% and the no claim discount is transferred to the  new vehicle, what  would be the premium for the new Nissan car?",
+    "options": {
+      "A": "N= 20,625",
+      "B": "N= 27,500",
+      "C": "N= 28,875",
+      "D": "N= 38,500"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "89ab955f-9633-4cf8-b170-0278a5ea39ea"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "What is the ledger entry for the sale of plant and machinery on credit to Wilson?",
+    "options": {
+      "A": "Credit Sales Account and debit Cash Account",
+      "B": "Credit Plant and Machinery Account and debit Wilson’s Account",
+      "C": "Credit Sales Account and debit Wilson’s Account",
+      "D": "Credit Plant and Machinery Account and debit Cash Account"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "ba200394-0729-4295-be7b-75cffe14df1f"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2015,
+    "question": "An enabling environment created to help an individual have effective control of his/her situation is known as",
+    "options": {
+      "A": "reinforcement",
+      "B": "empowerment",
+      "C": "endowment",
+      "D": "enhancement"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "374dad52-129d-4846-bba7-3dff61966cdb"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "christian-religious-studies",
+    "year": 2015,
+    "question": "Saul lied to Samuel when the (Saul)",
+    "options": {
+      "A": "allowed the soldiers to bring booties of the war home",
+      "B": "said that he had utterly destroyed the Amalekites.",
+      "C": "failed to kill the King of the Amalekites",
+      "D": "spared the Kenites in the war against the Amalekites"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "1f3d5594-46b4-484d-af73-14d29f58e1ee"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "literature-in-english",
+    "year": 2015,
+    "question": "A ballad is essentially a ____________ poem",
+    "options": {
+      "A": "descriptive",
+      "B": "dramatic",
+      "C": "pastoral",
+      "D": "narrative"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "66688f5b-0114-4a62-a6d5-bfd8e8b412d0"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "insurance",
+    "year": 2015,
+    "question": "One of the features of term assurance is",
+    "options": {
+      "A": "investment",
+      "B": "profit",
+      "C": "protection",
+      "D": "surrender"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "4582f68d-7037-442a-9f0d-f40ccfc723db"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Discount Received Account is a",
+    "options": {
+      "A": "real account",
+      "B": "personal account",
+      "C": "nominal account",
+      "D": "profit and loss account"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "4dfccb06-1106-4948-b35d-1a3ee8d70d24"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2015,
+    "question": "In order to avoid undue interference in the process of governance, there should be",
+    "options": {
+      "A": "clear cut separation of governmental powers",
+      "B": "proper fusion of governmental powers and functions",
+      "C": "more roles for traditional rulers in the governmental process",
+      "D": "additional responsibility for local government council"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "23e882df-76d2-463b-8f70-28a53c9b1558"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "christian-religious-studies",
+    "year": 2015,
+    "question": "Solomon told Hiram, King of Tyre, that he had decided to build a temple for the Lord because",
+    "options": {
+      "A": "the Lord had given him peace and all good things.",
+      "B": "his father, David never intended to build one",
+      "C": "he wanted to force Hiram to come to his aid",
+      "D": "Hiram had entered into a marriage alliance with his father"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "d7247a3c-75b6-4b14-b6a2-c33d1ff44e4e"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "literature-in-english",
+    "year": 2015,
+    "question": "The first four lines of the Shakespearean sonnet rhyme",
+    "options": {
+      "A": "abcd",
+      "B": "abba",
+      "C": "abab",
+      "D": "cdcd"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "2052997b-18de-4196-9590-672dd70c6613"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "insurance",
+    "year": 2015,
+    "question": "Which  of  the  following  statements  is  true  about property insurance?",
+    "options": {
+      "A": "The probability that the event may occur",
+      "B": "The probability that the event will not occur",
+      "C": "The probability that the event may or may not occur",
+      "D": "The probability that the event must occur"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "a241918d-f324-423d-87ec-eb735e4bc88b"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Which of the following accounts has a credit balance?",
+    "options": {
+      "A": "Capital",
+      "B": "Cash",
+      "C": "Drawings",
+      "D": "Premises"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "5ce465e2-3881-45d7-b332-0a22db414dda"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2015,
+    "question": "Red-tapism is one the shortcomings of",
+    "options": {
+      "A": "private enterprise",
+      "B": "public service",
+      "C": "non-governmental organization",
+      "D": "pressure groups"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "6f4cfe4b-92fc-432b-82c4-981e9fba14d2"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "christian-religious-studies",
+    "year": 2015,
+    "question": "During the Ammonite war, Uriah disobeyed King David by refusing to go to his house to sleep because",
+    "options": {
+      "A": "it was wrong to go home drunk",
+      "B": "his wife would regard him as a coward",
+      "C": "it would be unpatriotic to break military vow",
+      "D": "he suspected that the king had lost interest in the battle"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "3bef238e-551c-40f8-a20a-04582b600062"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "literature-in-english",
+    "year": 2015,
+    "question": "A story in which characters or actions represent abstract ideas or moral qualities is",
+    "options": {
+      "A": "an epic",
+      "B": "a legend",
+      "C": "an allegory",
+      "D": "a satire"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "84ff2edb-4576-431c-8f85-61dd6fd86806"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "insurance",
+    "year": 2015,
+    "question": "In a life assurance contract, when does  the  principle of insurable interest arise?",
+    "options": {
+      "A": "At the beginning of the contract",
+      "B": "At the time of claim",
+      "C": "At the middle of the contract",
+      "D": "At the time of payment of premium"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "f2cc5a44-8a54-4ed1-8177-0a82a8381acb"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Orderliness can be defined as",
+    "options": {
+      "A": "being punctual to work",
+      "B": "studying diligently in school",
+      "C": "doing things in a proper way",
+      "D": "learning the Western way of life"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "08cf3556-5f86-488a-b0bb-24e773ef8d84"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "The Traffic in Persons Prohibition and Administration Act was passed in Nigeria in",
+    "options": {
+      "A": "December 2001.",
+      "B": "October 2002",
+      "C": "August 2003",
+      "D": "April 2004."
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "a402208b-6223-4e1e-97a6-7dc32210abdb"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "The process of enabling someone to perform an action which adds value to his/her life is known as",
+    "options": {
+      "A": "employment",
+      "B": "recruitment",
+      "C": "socialization",
+      "D": "empowerment"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "1995f1b4-aced-470a-bd02-8719f30c47e2"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Rates are collected in Nigeria by",
+    "options": {
+      "A": "Federal Inland Revenue Service",
+      "B": "State Ministry of Finance",
+      "C": "Local Government Councils",
+      "D": "Council of Traditional Rulers"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "6f3bcaad-8753-48e1-9ea0-d2bffa0e7812"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "The Fourth Schedule of the 1999 Constitution of Nigeria outlines the functions of",
+    "options": {
+      "A": "federal government",
+      "B": "local government",
+      "C": "national government",
+      "D": "state government"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "deca336b-c754-413d-8b6b-5055f1f48654"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Lack of interest in politics by citizens in the country is referred to as political",
+    "options": {
+      "A": "ignorance",
+      "B": "apathy",
+      "C": "participation",
+      "D": "socialization"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "f6d864b8-b753-4e34-9761-8495d0cdca67"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Which of the following instruments is not used by a civil society group?",
+    "options": {
+      "A": "Propaganda",
+      "B": "Boycott",
+      "C": "Protest",
+      "D": "Violence"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "ff998d50-b318-4efc-827b-a2c55066e2d2"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "The administrative class in the public service is to",
+    "options": {
+      "A": "implement policies",
+      "B": "formulate policies",
+      "C": "veto policies",
+      "D": "oversee policies"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "4d6a3e83-d271-4627-8f3f-39b26a0137ee"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "“We the people of the Federal Republic of Nigeria” is usually the opening phrase of the preamble to",
+    "options": {
+      "A": "coup announcement",
+      "B": "government gazettes",
+      "C": "constitution",
+      "D": "mansard"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "1f23db2a-c100-4a1a-b324-aa88855d5259"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "One of the responsibilities of a good citizen is to",
+    "options": {
+      "A": "possess an international passport",
+      "B": "enjoy all amenities provided by government",
+      "C": "serve the country when required",
+      "D": "develop his potentialities to the fullest"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "51d6c06b-e203-4655-868b-de835e976341"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Naturalized citizens cannot be denied their legal status as members of a country unless if they",
+    "options": {
+      "A": "are jailed for one year within seven years of acquiring citizenship",
+      "B": "are found guilty to be spies or secret agents for another country",
+      "C": "refuse to represent the country in an international sporting event",
+      "D": "give adequate information to the host country"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "43c90070-7099-4095-b489-303460917894"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Citizenship education influences an individual to be",
+    "options": {
+      "A": "patriotic",
+      "B": "educated",
+      "C": "complacent",
+      "D": "competent"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "6385036a-98ba-4e54-9f3a-bd10b488a2be"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Which of the following is not an example of orderliness?",
+    "options": {
+      "A": "Listening skill",
+      "B": "Driving skill",
+      "C": "Decorum",
+      "D": "Deviance"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "39709d1c-1441-4f1f-93fe-32e2e5eac338"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Which of the following statements is not correct?",
+    "options": {
+      "A": "Valid driver’s license must be obtained before attempting to drive",
+      "B": "Flowing garment can be worn on a motorcycle or bicycle",
+      "C": "Headlights should be used during unfavourable weather",
+      "D": "Drivers must not engage in distractive activities while driving"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "1bc90351-b20e-4be1-90b2-e3b9cd146ec3"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Cultism can best be discouraged through",
+    "options": {
+      "A": "mentoring of cultists by the rich",
+      "B": "provision of jobs for cultists",
+      "C": "sensitization on the dangers of cultism",
+      "D": "establishment of cultists support groups"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "36ac331c-d87e-491e-91dc-4c8691f37f09"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Which of the following is a consequence of drug abuse?",
+    "options": {
+      "A": "Depression",
+      "B": "Victimization",
+      "C": "Inefficiency",
+      "D": "Cowardice"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "8c8b002e-4529-493b-abe0-7173d0ed68dc"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "The effect of human trafficking on the victims is",
+    "options": {
+      "A": "illiteracy",
+      "B": "affluence",
+      "C": "exposure",
+      "D": "exploitation"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "eedc950b-03bc-447e-b46c-ccc231c2f0ce"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "The general attitude of government and society towards cultism is that of",
+    "options": {
+      "A": "affection",
+      "B": "sympathy",
+      "C": "abhorrence",
+      "D": "support"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "324fe23e-bc58-4ecc-bc70-b2cf034ff68e"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Drug abuse can be prevented by",
+    "options": {
+      "A": "fighting drug addicts",
+      "B": "poverty reduction",
+      "C": "reducing drugs in circulation",
+      "D": "legal sanction"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "01b57e9b-1010-44cf-bd7a-808b4b62a255"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "A major factor responsible for human trafficking is",
+    "options": {
+      "A": "hunger",
+      "B": "illiteracy",
+      "C": "greed",
+      "D": "joblessness"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "d595f7b0-e5bc-414a-9df0-5284b20a64e1"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "People Living With HIV/AIDS (PLWHA) can be supported by",
+    "options": {
+      "A": "billing them for antiretroviral therapy",
+      "B": "providing drugs for them at subsidized rates",
+      "C": "providing special attires for them",
+      "D": "providing accommodation for them in designated locations"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "4b579e31-28e1-4362-8125-bbf8ed92fd28"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Cult members are particularly hostile to",
+    "options": {
+      "A": "lecturers",
+      "B": "perceived enemies",
+      "C": "their group members",
+      "D": "all students"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "8528356b-3ef1-47f1-ac7d-faad8e12ae6b"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Drug law enforcement agencies in Nigeria are not empowered to",
+    "options": {
+      "A": "execute drug suspects",
+      "B": "arrest drug barons",
+      "C": "prosecute drug traffickers",
+      "D": "rehabilitate drug addicts"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "8cf40fc5-7c83-4810-b866-381f39aa21c1"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Which of the following is not a means of reducing the incidence of HIV/AIDS in our society?",
+    "options": {
+      "A": "Education and enlightenment programs",
+      "B": "The use of specially designed cutlery by victims",
+      "C": "Avoiding pre-marital and extra-marital sex",
+      "D": "Upholding the value of chastity"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "d8fde350-6898-49fa-8335-e464d61fb996"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Youth empowerment promotes",
+    "options": {
+      "A": "self-reliance",
+      "B": "youthful exuberance",
+      "C": "pursuit of higher education",
+      "D": "foreign scholarship"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "37294475-b7da-493b-991e-01861a02e843"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "The Supreme Court of Nigeria helps in law",
+    "options": {
+      "A": "drafting",
+      "B": "application",
+      "C": "interpretation",
+      "D": "enforcement"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "f1c333b9-ef75-466b-9128-ddbe55b2b2be"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Democracy thrives most where there is",
+    "options": {
+      "A": "nonpartisan judiciary",
+      "B": "freedom of speech and association",
+      "C": "absence of universal suffrage",
+      "D": "one-party system"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "f54121fa-7f2b-4098-80ec-b9cd573c6582"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Rule of law is limited by the following except",
+    "options": {
+      "A": "state of emergency",
+      "B": "habeas corpus",
+      "C": "illiteracy",
+      "D": "immunity"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "94578c13-5903-4106-85e4-e4994e9be38f"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Preventive measures of HIV/AIDS do not include",
+    "options": {
+      "A": "abstinence",
+      "B": "screening of blood before transfusion",
+      "C": "use of barrier method",
+      "D": "stigmatization of victims"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "c2f36a28-a567-4f39-bc48-df47d1cc05b4"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "One of reasons leaders fail to protect the interest of their followers is",
+    "options": {
+      "A": "selfishness",
+      "B": "inadequate finance",
+      "C": "ignorance",
+      "D": "rigid policies"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "c7c275ba-4fcf-4aa9-922d-fb05135c14b6"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Which of the following is not a form of political participation?",
+    "options": {
+      "A": "Taking part in voters’ registration exercise",
+      "B": "Voting during elections",
+      "C": "Joining political party",
+      "D": "Ballot box stuffing during elections"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "2efd5e6b-942b-4957-8abb-aaa21488254d"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Civil Society groups perform the following roles during general elections except",
+    "options": {
+      "A": "educating the voters",
+      "B": "serving as watchdog",
+      "C": "counting votes",
+      "D": "stimulating participation"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "7f60d9ad-8171-4cf9-b1c1-2d64dfab64a8"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Which of the following is not an example of civil society group?",
+    "options": {
+      "A": "United Action for Democracy",
+      "B": "United Nations Organization",
+      "C": "Transition Monitoring Group",
+      "D": "Amnesty International"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "4a1f2ca6-f316-4f17-a543-e71f8e038e2b"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "One of the major complaints against public service is",
+    "options": {
+      "A": "inefficiency",
+      "B": "understaffing",
+      "C": "victimization",
+      "D": "discrimination"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "15e7835d-860a-4b49-a842-a30c72c66062"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Which of the following is not a way of improving public service?",
+    "options": {
+      "A": "Politicization",
+      "B": "Refresher courses",
+      "C": "The use of Code Conduct Bureau",
+      "D": "Reformation"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "eb64b05c-6ea0-4758-8520-64ef8b9cffd4"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Children that are not cared for are mostly prone to",
+    "options": {
+      "A": "criminal attitudes",
+      "B": "terminal diseases",
+      "C": "examination failure",
+      "D": "forced migration"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "4125b837-e9be-4ee2-8d63-9c3d0cf58501"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "The motherland in the monologue could best be described as",
+    "options": {
+      "A": "a nation in transition",
+      "B": "a morally upgrading country",
+      "C": "a socially viable nation",
+      "D": "an ethically bankrupt country"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "58cdc1b5-f442-4eb3-9718-e950fb6de509"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "In spite of the state of affairs reflected in the above monologue, the citizens can make the country better by being committed to",
+    "options": {
+      "A": "promoting inter-communal relations",
+      "B": "strengthening capacity building",
+      "C": "championing moral values",
+      "D": "encouraging interpersonal relations"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "ef73ee32-e07b-4217-9234-19c0df72bdfa"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Based on the monologue above, the best approach to curb moral decadence in the motherland is by",
+    "options": {
+      "A": "value re-orientation",
+      "B": "introducing war against corruption",
+      "C": "legalizing capital punishment",
+      "D": "sending corrupt officials on exile"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "6700d91a-c083-41d2-931a-da2b4e7064b9"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "The most important contribution of responsible parenthood to national development is that it",
+    "options": {
+      "A": "increases youthful population",
+      "B": "fosters national integration",
+      "C": "augments the nation workforce",
+      "D": "breeds dependable citizenry"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "2bf7cbe5-5354-4d4d-85fc-948c1cb6231b"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Which of the following can not be easily abused?",
+    "options": {
+      "A": "Cosmetics",
+      "B": "Stimulant",
+      "C": "Tobacco",
+      "D": "Narcotics"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "6d1e260e-5085-4a6c-9d9d-1fce1f8c03b9"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Dr. Fajir cannot exercise some basic rights because he",
+    "options": {
+      "A": "was a suspect in a criminal case",
+      "B": "was found guilty of a criminal offence",
+      "C": "failed to comply with court order",
+      "D": "embezzled public fund"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "a3d87d54-fcaa-482a-ad33-ed12184e7f89"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "According to the above story, the open trial of Dr. Fajir and his representation by lawyers of his choice in a court of competent jurisdiction is an indication of",
+    "options": {
+      "A": "respect for habeas corpus",
+      "B": "freedom of expression",
+      "C": "respect for human rights",
+      "D": "freedom of legal representation"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "9451cd03-5b74-43e8-a8d5-0fc30d58de39"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Based on the above story, which of the following would Dr.Fajir not be allowed to do while in prison?",
+    "options": {
+      "A": "Voting during elections",
+      "B": "Engaging in hard labour",
+      "C": "Participating in prison fellowship",
+      "D": "Writing examination"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "16d7a0db-7846-4144-858d-b15b1584a7dc"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "The most important place for building good values is the",
+    "options": {
+      "A": "social welfare centre",
+      "B": "workplace",
+      "C": "family",
+      "D": "media houses"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "ebc36236-8b69-491a-91a5-1d0dee27abcd"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "civic-education",
+    "year": 2016,
+    "question": "Citizen’s compliance with tenets of the Nigerian National Pledge will enable the country to",
+    "options": {
+      "A": "receive reciprocal assistance",
+      "B": "witness value clarification",
+      "C": "get international aid",
+      "D": "experience development"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "c2e82f6b-ed25-4bcc-8c90-863c1fe050ad"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "mathematics",
+    "year": 2021,
+    "question": "If (x + 2) and (x - 1) are factors of the expression Lx+2kx<sup>2</sup>+24\n, find the values of L and k.",
+    "options": {
+      "A": "l = -12, k = -6",
+      "B": "l = -2 , k = 1",
+      "C": "l = -2 , k = -1",
+      "D": "l = 0, k = 1"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "334ecaad-4738-4a04-86e0-a2cfa28645ff"
+  }
+]

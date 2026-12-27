@@ -1,0 +1,22 @@
+# Data pipeline (local, Python 3.11+)
+requests>=2.31
+datasets>=2.18
+huggingface-hub>=0.24
+PyMuPDF>=1.24          # fast PDF text extraction
+# Optional, for math/science PDFs with formulas:
+# marker-pdf>=0.3       # PDF -> clean markdown (needs torch; heavy)
+# docling>=2.0          # alternative PDF -> structured markdown
+
+# Vision transcription (src/vision_transcribe.py) — needs a GPU ideally:
+torch>=2.4
+transformers>=4.49    # for Qwen2-VL / Qwen2.5-VL
+pillow>=10.0
+accelerate>=0.34
+
+# Inference API (src/serve.py):
+fastapi>=0.115
+uvicorn>=0.30
+peft>=0.13
+
+# Colab training deps are installed inside the notebook
+# (unsloth, trl, transformers, datasets, peft, trl, accelerate)

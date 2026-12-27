@@ -1,0 +1,776 @@
+[
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Which of the following describes a trial balance?",
+    "options": {
+      "A": "It is a special account",
+      "B": "It is a list of balances in the books",
+      "C": "It reveals the financial position of a business",
+      "D": "It shows all the entries in the books of a business"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "51b4039a-79a4-4079-b2c5-5edacfbb6065"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Which of the following is not a feature of accounting information?",
+    "options": {
+      "A": "Affordability",
+      "B": "Timeliness",
+      "C": "Accuracy",
+      "D": "Completeness"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "ac3a0897-3bca-4e81-8304-dc7ccb1683ee"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Which of the following is the equation for determining net profit or loss from the records of a firm?",
+    "options": {
+      "A": "Closing Capital - Drawings - Capital Introduced",
+      "B": "Opening Capital + Drawings - Closing Capital",
+      "C": "Closing Capital + Opening Capital - Drawings",
+      "D": "Closing Capital + Drawings - Opening Capital"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "428600f2-2289-4b96-8434-bc033c1ec68c"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Purchase invoice is first entered in the",
+    "options": {
+      "A": "purchases account",
+      "B": "cash book",
+      "C": "sales journal",
+      "D": "purchase journal"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "4535a24d-1307-4dff-a7f9-72a9b3e64d78"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Assets acquired is recorded by debiting",
+    "options": {
+      "A": "Asset Account, crediting Cash Account",
+      "B": "Cash Account, crediting Asset Account",
+      "C": "Purchase of Business Account, crediting Sale of Business Account",
+      "D": "Asset Account, crediting Purchase of business Account"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "ad36b759-ef99-465d-9602-17582375f39b"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Goods returned to a supplier is",
+    "options": {
+      "A": "debited to Returns outwards account",
+      "B": "credited to Returns outwards account",
+      "C": "debited to Returns inwards account",
+      "D": "credited to Returns inwards account"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "33dbf05f-09f7-476f-870d-52be846d10dc"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Which of the following is a real account?",
+    "options": {
+      "A": "Plant account",
+      "B": "Salaries account",
+      "C": "Creditors account",
+      "D": "Trading account"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "782cef11-bc80-4bcb-84ee-8533592f4aff"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "The accounting ledger for goods sold on credit are debit",
+    "options": {
+      "A": "Debtors Account, credit Sales Account",
+      "B": "Creditors Account, credit Sales Account",
+      "C": "Sales Account, credit Debtors Account",
+      "D": "Sales Account, credit Creditors Account"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "79ff8d7f-b40d-429b-8b5e-d21948d66875"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Which of the following is not a book of original entry?",
+    "options": {
+      "A": "Sales journal",
+      "B": "Purchases account",
+      "C": "Cash account",
+      "D": "Return inwards journal"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "15f3fc60-b644-4d06-a399-174c577e6c43"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "What is the ledger entry for the sale of plant and machinery on credit to Wilson?",
+    "options": {
+      "A": "Credit Sales Account and debit Cash Account",
+      "B": "Credit Plant and Machinery Account and debit Wilson’s Account",
+      "C": "Credit Sales Account and debit Wilson’s Account",
+      "D": "Credit Plant and Machinery Account and debit Cash Account"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "ba200394-0729-4295-be7b-75cffe14df1f"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Discount Received Account is a",
+    "options": {
+      "A": "real account",
+      "B": "personal account",
+      "C": "nominal account",
+      "D": "profit and loss account"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "4dfccb06-1106-4948-b35d-1a3ee8d70d24"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Which of the following accounts has a credit balance?",
+    "options": {
+      "A": "Capital",
+      "B": "Cash",
+      "C": "Drawings",
+      "D": "Premises"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "5ce465e2-3881-45d7-b332-0a22db414dda"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "The accounting entry to correct sales day book overcast is",
+    "options": {
+      "A": "debit Sales Account and credit Debtors Account",
+      "B": "debit Suspense Account and credit Sales Account",
+      "C": "debit Debtors Account and credit Suspense Account",
+      "D": "debit Sales Account and credit Suspense Account"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "fae26944-7b9e-4ff2-8050-d9db1f67b31b"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Which of the following expresses the accounting equating?",
+    "options": {
+      "A": "Capital + Assets = Liabilities",
+      "B": "Assets - Liabilities = Capital",
+      "C": "Liabilities + Current Assets = Fixed Assets",
+      "D": "Liabilities - Capital = Current Assets"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "f9818df1-3de8-4ea5-8376-5b7c867c5988"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "When the invoice of a customer is overcast, the supplier will send to him a",
+    "options": {
+      "A": "cheque",
+      "B": "payment voucher",
+      "C": "debit note",
+      "D": "credit note"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "a7064c52-30bb-49ad-b56a-0d2d88c360bd"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Unpresented cheques are cheque",
+    "options": {
+      "A": "that have been recorded in the cash book, but not by the bank",
+      "B": "that have been received by the bank, but recorded in the cash book",
+      "C": "returned by the bank",
+      "D": "written, but not handed over to customers"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "4aec0a6e-263e-48da-b739-988dab07df09"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "The cost of putting goods into a saleable condition is charged to",
+    "options": {
+      "A": "balance sheet",
+      "B": "trial balance",
+      "C": "profit and loss account",
+      "D": "trading account"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "d4fd1a1e-38ec-4014-a2ca-02029c52e031"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Which of the following is not a method of depreciating fixed assets?",
+    "options": {
+      "A": "Revaluation",
+      "B": "Straight line",
+      "C": "Diminishing balance",
+      "D": "Obsolescence"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "47bd70b8-b32f-418a-92e1-9eae0c3a7932"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "In preparing a profit and loss account, a decrease in provision for doubtful debts accounts is treated as",
+    "options": {
+      "A": "Currentability",
+      "B": "expenses",
+      "C": "Income",
+      "D": "Current asset"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "3053095a-89cb-4619-90cc-88ccc2b91813"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Which of the following items is found in the sales ledger control account?",
+    "options": {
+      "A": "Discount received",
+      "B": "Total credit purchases",
+      "C": "Discount allowed",
+      "D": "Returns outwards"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "b7c11165-194d-436b-a88b-a55be6526b2e"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "The process of using sales ledger balance to cancel off purchases ledger balance is",
+    "options": {
+      "A": "balancing",
+      "B": "set off",
+      "C": "reconciliation",
+      "D": "cancelling"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "2bdfdf75-dea7-420f-82ff-c47607f69067"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "The total of the returns outwards journal is posted to the",
+    "options": {
+      "A": "credit side of the returns outwards book",
+      "B": "debit side of the returns outwards account",
+      "C": "debit side of the purchases returns book",
+      "D": "credit side of the returns outwards account"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "cba0c0b5-3b8a-4bba-aff6-830070532686"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Which of the following is not revealed by a firm’s accounting records?",
+    "options": {
+      "A": "Profit of a period",
+      "B": "Quality of labour force",
+      "C": "Credit worthiness",
+      "D": "Value of assets"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "80d4d880-29e2-4113-9425-d2db2b4e3fc4"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "In the balance sheet of a social club, subscription owing is treated as a",
+    "options": {
+      "A": "current liability",
+      "B": "current asset",
+      "C": "tangible asset",
+      "D": "long-term liability"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "dd7175e2-2a3d-479a-89f1-ef78ef33f19e"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "The accounting concept that allows the cost of kitchen cutlery to be expensed, though it will be used for more than one year is",
+    "options": {
+      "A": "materiality",
+      "B": "accrual",
+      "C": "going concern",
+      "D": "business entity"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "2180b68b-5c8d-4c87-8a30-a9fdec1779e0"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "The accounting concept that assumes that a business will continue operating for an indefinite period is",
+    "options": {
+      "A": "business entity",
+      "B": "going concern",
+      "C": "consistency",
+      "D": "duality"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "f957d9c7-e10d-4930-b5d3-e2b7af57a35f"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "The accounting concept that states that a firm’s financial affairs must be separated from that of the owner’s private transactions is",
+    "options": {
+      "A": "business entity",
+      "B": "going concern",
+      "C": "consistency",
+      "D": "duality"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "c52e3d4c-b78e-4e55-8ed3-1898362231a9"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Goodwill is recognized in partnership accounts when",
+    "options": {
+      "A": "the business makes a huge profit",
+      "B": "the business has good customer relationship",
+      "C": "a partner is dormant",
+      "D": "a new partner is admitted"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "1c67c631-a189-4b6c-bfcc-855fa0d28574"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "In which of the following accounts is interest on partners capital found?",
+    "options": {
+      "A": "Profit and loss",
+      "B": "Trading",
+      "C": "Income surplus",
+      "D": "Profit and loss appropriation."
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "348d2b42-f7eb-464a-a551-fdb84bdeba2b"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Which of the following is not stated in the partnership agreement?",
+    "options": {
+      "A": "Profit sharing ratio",
+      "B": "Interest on capital",
+      "C": "Interest on fixed asset",
+      "D": "Purpose of partnership"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "0abcf2e6-fffc-4803-80c7-47ab3b8b3306"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "How much was paid for goodwill?",
+    "options": {
+      "A": "GHc/ 350,000",
+      "B": "GHc/ 260,000",
+      "C": "GHc/  90,000",
+      "D": "GHc/ 60,000"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "72fde325-5d8f-4c1a-8bed-48fa5def71a8"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "The double entry to record the goodwill in the books is debit",
+    "options": {
+      "A": "Cash Account and credit Goodwill Account",
+      "B": "Goodwill Account and credit Purchase of Business Account",
+      "C": "Goodwill Account and credit Cash Account",
+      "D": "Purchase of Business Account and credit Cash Account"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "b16495aa-fa56-4c83-80fd-c19f95a7194f"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "The document which sets out the internal arrangement for the proper management of a company is the",
+    "options": {
+      "A": "prospectus",
+      "B": "article of association",
+      "C": "memorandum of association",
+      "D": "certificate of incorporation"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "3735798b-d81b-44d0-8ddc-b4a45bcb3491"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "A person who has applied to purchase shares in a company is referred to as",
+    "options": {
+      "A": "a promoter",
+      "B": "a subscriber",
+      "C": "an allottee",
+      "D": "an underwriter"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "420e07b1-fbbb-4a47-9d56-944859893a31"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Which of the following expenses is allocated according to the floor \tarea?",
+    "options": {
+      "A": "Wages and Salaries",
+      "B": "Rent and rates",
+      "C": "Canteen expenses",
+      "D": "Discount allowed"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "207eff65-8576-4be2-8bf8-61fb1860df08"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Goods stolen at the branch is debited to",
+    "options": {
+      "A": "Defalcations Account",
+      "B": "Branch Stock Account",
+      "C": "Branch Adjustment Account",
+      "D": "Branch Debtors Account"
+    },
+    "answer": "C",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "542c9db2-562e-4e73-a381-783da35ab0bb"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Which of the following is a source of revenue for a local government?",
+    "options": {
+      "A": "Personal income tax",
+      "B": "Company registration fees",
+      "C": "Royalties",
+      "D": "Market tolls"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "a3c7bffc-1a1d-4ce7-9121-2112f1fa50bd"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "The instrument used to release fund which the minister of finance had earlier withheld is",
+    "options": {
+      "A": "reserve expenditure warrant",
+      "B": "supplementary general warrant",
+      "C": "provisional general warrant",
+      "D": "supplementary statutory warrant"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "0f16a382-af39-4d15-8270-401893ddd106"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Which of the following relates to cash basis of accounting?",
+    "options": {
+      "A": "Accruals and prepayments are considered",
+      "B": "Debtors and creditors are recorded",
+      "C": "Fixed assets are written off in the year of purchase",
+      "D": "Profits are maximized"
+    },
+    "answer": "D",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "ef412bfb-0e41-428b-9327-5afca8c87606"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Which of the following is found on the credit side of a partnership’s appropriation of profit account?",
+    "options": {
+      "A": "Interest on capital",
+      "B": "Interest on drawings",
+      "C": "share of profit",
+      "D": "Drawings"
+    },
+    "answer": "B",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "73dcd7c8-cec9-4a3b-8eff-e2348c560ceb"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "Which of the following is a spreadsheet application?",
+    "options": {
+      "A": "Excel",
+      "B": "Word",
+      "C": "Internet",
+      "D": "Windows"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "7fa29b9f-dd5e-40d9-9bdf-de42e721403a"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "accounting",
+    "year": 2015,
+    "question": "The quality of output information depends on the",
+    "options": {
+      "A": "quality of input data",
+      "B": "time of processing",
+      "C": "speed of processing",
+      "D": "quantity of output device"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "83e3910d-d4f1-4299-85a9-4567656b822f"
+  },
+  {
+    "source": "aloc",
+    "exam": "WAEC",
+    "subject": "mathematics",
+    "year": 2021,
+    "question": "If (x + 2) and (x - 1) are factors of the expression Lx+2kx<sup>2</sup>+24\n, find the values of L and k.",
+    "options": {
+      "A": "l = -12, k = -6",
+      "B": "l = -2 , k = 1",
+      "C": "l = -2 , k = -1",
+      "D": "l = 0, k = 1"
+    },
+    "answer": "A",
+    "explanation": null,
+    "image": null,
+    "topic": null,
+    "aloc_id": "334ecaad-4738-4a04-86e0-a2cfa28645ff"
+  }
+]
